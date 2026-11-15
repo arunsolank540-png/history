@@ -1,0 +1,168 @@
+{
+ "duration": 72.083,
+ "cues": [
+  {
+   "t": 0.1,
+   "type": "whoosh",
+   "gain": 0.6
+  },
+  {
+   "t": 5.94,
+   "type": "ding",
+   "gain": 0.8
+  },
+  {
+   "t": 7.241,
+   "type": "whoosh"
+  },
+  {
+   "t": 7.86,
+   "type": "pop",
+   "gain": 0.7
+  },
+  {
+   "t": 9.906,
+   "type": "whoosh"
+  },
+  {
+   "t": 13.2,
+   "type": "ding",
+   "gain": 0.8
+  },
+  {
+   "t": 13.986,
+   "type": "whoosh"
+  },
+  {
+   "t": 16.52,
+   "type": "thud",
+   "gain": 1
+  },
+  {
+   "t": 18.697,
+   "type": "whoosh"
+  },
+  {
+   "t": 21.14,
+   "type": "pop",
+   "gain": 0.8
+  },
+  {
+   "t": 22.858,
+   "type": "whoosh"
+  },
+  {
+   "t": 25.86,
+   "type": "ding",
+   "gain": 0.9
+  },
+  {
+   "t": 26.659,
+   "type": "whoosh"
+  },
+  {
+   "t": 27.84,
+   "type": "ding",
+   "gain": 0.8
+  },
+  {
+   "t": 30.125,
+   "type": "whoosh"
+  },
+  {
+   "t": 32.96,
+   "type": "pop",
+   "gain": 0.8
+  },
+  {
+   "t": 35.49,
+   "type": "whoosh"
+  },
+  {
+   "t": 37.68,
+   "type": "whoosh",
+   "gain": 0.9
+  },
+  {
+   "t": 38.4,
+   "type": "whoosh"
+  },
+  {
+   "t": 39,
+   "type": "slam",
+   "gain": 0.9
+  },
+  {
+   "t": 39.546,
+   "type": "whoosh"
+  },
+  {
+   "t": 42.46,
+   "type": "whoosh",
+   "gain": 1
+  },
+  {
+   "t": 43.416,
+   "type": "whoosh"
+  },
+  {
+   "t": 46.46,
+   "type": "thud",
+   "gain": 1
+  },
+  {
+   "t": 47.227,
+   "type": "whoosh"
+  },
+  {
+   "t": 51.06,
+   "type": "thud",
+   "gain": 1
+  },
+  {
+   "t": 51.658,
+   "type": "whoosh"
+  },
+  {
+   "t": 55.1,
+   "type": "ding",
+   "gain": 0.8
+  },
+  {
+   "t": 55.81,
+   "type": "whoosh"
+  },
+  {
+   "t": 56.86,
+   "type": "slam",
+   "gain": 0.9
+  },
+  {
+   "t": 59.2,
+   "type": "whoosh"
+  },
+  {
+   "t": 62.4,
+   "type": "ding",
+   "gain": 1
+  },
+  {
+   "t": 63.053,
+   "type": "whoosh"
+  },
+  {
+   "t": 64.98,
+   "type": "ding",
+   "gain": 0.9
+  },
+  {
+   "t": 67.103,
+   "type": "whoosh"
+  },
+  {
+   "t": 70.14,
+   "type": "ding",
+   "gain": 1
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "The 63-Year-Old Who Conquered Niagara in a Barrel",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.35,
+  "outro": 1.2,
+  "gap": 0.22,
+  "music": "bounce",
+  "sources": [
+    "Niagara Falls Public Library, 'Annie Edson Taylor: First to Conquer Niagara Falls' (1901)",
+    "Smithsonian Magazine, 'The Daredevil of Niagara Falls'",
+    "Library of Congress, Historical Records of October 24, 1901"
+  ],
+  "lines": [
+    { "text": "In nineteen-o-one, a sixty-three-year-old retired schoolteacher decided to jump off Niagara Falls.", "caps": "In 1901, | a 63-year-old | retired teacher | decided to jump | off Niagara Falls." },
+    { "text": "She was dead broke, and needed cash fast." },
+    { "text": "So Annie Edson Taylor built a custom five-foot oak barrel," },
+    { "text": "padded it with a mattress, and strapped an anvil to the bottom so it stayed upright.", "caps": "padded it | with a mattress, | and strapped | an anvil | to the bottom." },
+    { "text": "Then, she tested it by sending a domestic cat over the falls first." },
+    { "text": "Miraculously, the cat survived with just a tiny scratch." },
+    { "text": "So on her sixty-third birthday, Annie climbed inside." },
+    { "text": "Her crew sealed the lid, and used a bicycle pump to fill the barrel with compressed air.", "caps": "Her crew | sealed the lid, | and used | a bicycle pump | for air." },
+    { "text": "They towed the barrel into the roaring Niagara River," },
+    { "text": "and cut the rope." },
+    { "text": "The barrel spun wildly through the raging river rapids," },
+    { "text": "before plunging one hundred and seventy feet down the massive waterfall!", "caps": "before plunging | 170 feet | down the | massive waterfall!" },
+    { "text": "It slammed into the water below and disappeared under the crashing white foam." },
+    { "text": "Seventeen minutes later, the battered barrel bobbed back to the surface." },
+    { "text": "Rescuers frantically sawed the top off with a hand saw," },
+    { "text": "and Annie stepped out alive, clutching her lucky heart pillow." },
+    { "text": "She became the first person ever to survive the falls in a barrel,", "caps": "She became | the first person | to survive | in a barrel," },
+    { "text": "warning the crowd: 'Nobody should ever do that again.'", "gap": 0.35 }
+  ]
+}
