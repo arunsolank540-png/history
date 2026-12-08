@@ -1,0 +1,274 @@
+{
+  "id": "PauseEveryone",
+  "slug": "pause-everyone",
+  "topic": "What if you could pause everyone else?",
+  "title": [
+    "WHAT IF YOU COULD",
+    "PAUSE EVERYONE ELSE?"
+  ],
+  "accent": "PAUSE",
+  "power": {
+    "word": "Pause",
+    "sound": "a sharp digital freeze click as the world locks in place",
+    "look": "cool slate freeze grade, PAUSED chip, and a frozen 00:00 timer dial while Pip moves freely",
+    "rule": "Everything around you locks completely still except you."
+  },
+  "voice": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-lite-tts",
+    "voice": "Puck",
+    "style": "natural conversational Hindi YouTube Shorts explainer, clear standard Indian Hindi pronunciation, curious and engaging, steady crisp pace",
+    "transcribe_model": "gemini-3.5-transcribe",
+    "language": "hi-IN"
+  },
+  "script": [
+    {
+      "beat": "1 cold open, demo 1 (small and selfish)",
+      "tts": "आखिरी कुकी गायब हो रही है। पॉज़। अब तुम्हारी।",
+      "text": "Aakhiri cookie gayab ho rahi hai. Pause. Ab tumhari."
+    },
+    {
+      "beat": "1 cold open, demo 2 (useful)",
+      "tts": "टेस्ट का टाइम खत्म। पॉज़। जवाब बदल दो।",
+      "text": "Test ka time khatam. Pause. Jawab badal do."
+    },
+    {
+      "beat": "1 cold open, demo 3 (a little uncanny)",
+      "tts": "दोस्त हँसते हुए रुक गया। पॉज़। हवा तक जम गई।",
+      "text": "Dost hanste hue ruk gaya. Pause. Hawa tak jam gayi."
+    },
+    {
+      "beat": "2 the premise (title card)",
+      "tts": "क्या होता अगर तुम सबको पॉज़ कर पाते?",
+      "text": "Kya hota agar tum sabko pause kar paate?"
+    },
+    {
+      "beat": "3 the fun part",
+      "tts": "बिल्कुल कमाल, है ना?",
+      "text": "Bilkul kamaal, hai na?"
+    },
+    {
+      "beat": "4 the turn: real physics with numbers",
+      "tts": "पर हवा के अणु पाँच सौ मीटर प्रति सेकंड से चलते हैं। सब पॉज़, तो साँस और रोशनी बंद। ये सच है।",
+      "text": "Par hawa ke molecules paanch sau meter per second se chalte hain. Sab pause, to saans aur roshni band. Ye sach hai."
+    },
+    {
+      "beat": "5-7 folded into a threat",
+      "tts": "पर रुको... वो पीछे कौन हिला?",
+      "text": "Par ruko... woh peeche kaun hila?"
+    }
+  ],
+  "science": [
+    {
+      "claim": "Air molecules at room temperature move at roughly 500 meters per second (~1,800 km/h).",
+      "working": "From kinetic theory of gases, v_rms = sqrt(3RT / M). For dry air (molar mass M = 0.02897 kg/mol) at room temperature (20 C = 293.15 K) and R = 8.3145 J/(mol*K): v_rms = sqrt(3 * 8.3145 * 293.15 / 0.02897) = 502.4 m/s (~1,809 km/h), usually cited as ~500 m/s. Sound waves in air at 20 C travel at 343 m/s. If everything else paused, air molecules would freeze at 0 m/s (cannot flow into lungs or transmit sound) and photons would freeze in place.",
+      "source": "OpenStax University Physics Vol. 2, Ch. 2 (Kinetic Theory of Gases: Pressure, Temperature, and RMS Speed); standard dry air molecular mass 28.97 g/mol"
+    }
+  ],
+  "gaps": {
+    "word": 0.09,
+    "comma": 0.16,
+    "sentence": 0.24,
+    "question": 0.36,
+    "pairs": {
+      "hai|Pause": 0.18,
+      "Pause|Ab": 0.28,
+      "tumhari|Test": 0.36,
+      "khatam|Pause": 0.18,
+      "Pause|Jawab": 0.28,
+      "do|Dost": 0.36,
+      "gaya|Pause": 0.18,
+      "Pause|Hawa": 0.28,
+      "gayi|Kya": 0.42,
+      "paate|Bilkul": 0.36,
+      "na|Par": 0.4,
+      "hain|Sab": 0.24,
+      "band|Ye": 0.26,
+      "hai|Par": 0.46
+    }
+  },
+  "shots": [
+    {
+      "id": "S1",
+      "size": "medium",
+      "set": "kitchen",
+      "key": 12,
+      "note": "Mom reaches across the kitchen island for the last chocolate chip cookie while Pip watches from the left."
+    },
+    {
+      "id": "S2",
+      "size": "macro insert, top-down",
+      "set": "kitchen island",
+      "key": 9,
+      "note": "Mom's frozen hand hovers beside the plate while Pip's sleeve reaches in and snatches the cookie."
+    },
+    {
+      "id": "S3",
+      "size": "close-up",
+      "set": "kitchen",
+      "key": 10,
+      "note": "Pip takes a smug bite of the stolen cookie while blurred Mom stays frozen reaching at the empty plate."
+    },
+    {
+      "id": "S4",
+      "size": "wide, over-the-shoulder",
+      "set": "classroom",
+      "key": 12,
+      "note": "Over a classmate's shoulder: the test clock ticks out, wrong cross on the board, Pip worried at his desk."
+    },
+    {
+      "id": "S5",
+      "size": "medium close-up",
+      "set": "classroom",
+      "key": 14,
+      "note": "Class frozen behind Pip as his paper fills with green ticks and A+, tag 56 pops on with check mark."
+    },
+    {
+      "id": "S6",
+      "size": "wide",
+      "set": "lounge",
+      "key": 14,
+      "note": "Night lounge lit by TV and moon: Mo laughs on the sofa with a mug while the cat rests."
+    },
+    {
+      "id": "S7",
+      "size": "close-up",
+      "set": "lounge",
+      "key": 14,
+      "note": "Mo frozen mid-laugh with his mug tilted in mid-air; Pip waves a mitten right in front of Mo's face while dust specks hang still."
+    },
+    {
+      "id": "S8",
+      "size": "title, wide",
+      "set": "rooftop",
+      "key": 44,
+      "note": "Pip on the dusk rooftop parapet looking over the frozen city and birds mid-flight; title card WHAT IF YOU COULD PAUSE EVERYONE ELSE?"
+    },
+    {
+      "id": "S9",
+      "size": "low angle",
+      "set": "rooftop",
+      "key": 18,
+      "note": "Looking up at Pip against the warm dusk sky, arms raised happily with sparkles."
+    },
+    {
+      "id": "S10",
+      "size": "schematic",
+      "set": "schematic",
+      "key": 46,
+      "note": "Blueprint schematic of room air molecules racing at 500 m/s with velocity arrows."
+    },
+    {
+      "id": "S11",
+      "size": "close-up",
+      "set": "rooftop (red)",
+      "key": 28,
+      "note": "The sky turns crimson and city lights sweep out; air speed hits 0 m/s and O2: BLOCKED flashes while Pip gasps in shock."
+    },
+    {
+      "id": "S12",
+      "size": "over-the-shoulder",
+      "set": "rooftop (red)",
+      "key": 22,
+      "note": "Over Pip's frozen shoulder: across the red rooftop, a dark figure in a suit is NOT frozen and steps forward."
+    },
+    {
+      "id": "S13",
+      "size": "extreme close-up",
+      "set": "rooftop (red)",
+      "key": 18,
+      "note": "The figure in the suit under red rim light, amber eyes glowing as he steps closer before cutting to black."
+    }
+  ],
+  "edit": [
+    { "shot": "S1", "at": "Aakhiri" },
+    { "shot": "S2", "at": "Pause", "look": "pause" },
+    { "shot": "S3", "at": "Ab" },
+    { "shot": "S4", "at": "Test" },
+    { "shot": "S5", "at": "Pause", "look": "pause" },
+    { "shot": "S6", "at": "Dost" },
+    { "shot": "S7", "at": "Pause", "look": "pause" },
+    { "shot": "S8", "at": "Kya" },
+    { "shot": "S9", "at": "Bilkul" },
+    { "shot": "S10", "at": "Par" },
+    { "shot": "S11", "at": "Sab", "look": "pause" },
+    { "shot": "S12", "at": "Par" },
+    { "shot": "S13", "at": "kaun" }
+  ],
+  "fx": [
+    { "at": "S2", "kind": "flash", "color": "#DDF2FF", "o": 0.45 },
+    { "at": "S5", "kind": "flash", "color": "#DDF2FF", "o": 0.45 },
+    { "at": "S7", "kind": "flash", "color": "#DDF2FF", "o": 0.45 },
+    { "at": "S8", "kind": "flash", "color": "#FFF3DC", "o": 0.45 },
+    { "at": "S11", "kind": "flash", "color": "#FF3344", "o": 0.55 },
+    { "at": "S11", "kind": "shake", "len": 10, "amp": 10 },
+    { "at": "S13", "kind": "flash", "color": "#FF3344", "o": 0.35 }
+  ],
+  "cast": [
+    "Pip (hero, hoodie)",
+    "Mom",
+    "Mo",
+    "Suit"
+  ],
+  "sound": {
+    "clips": {
+      "room_tone": ["quiet indoor room tone in the evening, faint distant city hum, no voices", 12.5],
+      "roof_wind": ["a gentle evening breeze on a city rooftop, distant traffic", 7.0],
+      "music": ["playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals", 17.0],
+      "copy_click": ["a crisp satisfying computer copy click with a tiny soft digital chime, short", 0.5],
+      "cookie_crunch": ["one crunchy bite into a chocolate chip cookie, close up", 0.6],
+      "pop": ["a cartoon speech bubble pop, short and bright", 0.5],
+      "sparkle": ["a short bright magical sparkle twinkle, cartoon", 0.8],
+      "class_murmur": ["a quiet classroom murmur, kids whispering, chairs shuffling", 2.0],
+      "ding": ["a correct answer ding, bright bell chime", 0.8],
+      "title_boom": ["a cinematic whoosh rising into a deep boom impact", 1.6],
+      "counter_tick": ["a fast mechanical counter ticking up rapidly, digits rolling over, getting faster", 1.6],
+      "drone_hit": ["a dark ominous low drone hit, deep cinematic horror sting", 2.6],
+      "dread_drone": ["a very low quiet unsettling sub bass drone swelling slowly, dread, no melody", 2.5],
+      "heartbeat": ["one single deep slow human heartbeat thump, close and low", 0.7],
+      "big_step": ["a cartoon exaggerated careful tiptoe step, light airy whoosh", 0.7],
+      "bulb_pop": ["a small light bulb popping out, a tiny glass tink and fizz", 0.5],
+      "switch_off": ["a heavy electrical breaker switching off with a dull clunk", 0.5]
+    },
+    "events": [
+      ["S1", "room_tone", 0.06, "onset", "S8"],
+      ["S2+11", "copy_click", 0.35],
+      ["S2+14", "pop", 0.25],
+      ["S3+10", "cookie_crunch", 0.32],
+      ["S3+16", "sparkle", 0.18],
+      ["S4", "class_murmur", 0.08, "onset", "S5"],
+      ["S5+11", "copy_click", 0.35],
+      ["S5+16", "ding", 0.32],
+      ["S5+20", "sparkle", 0.18],
+      ["S7+11", "copy_click", 0.35],
+      ["S8+2", "title_boom", 0.18, "peak"],
+      ["S8", "roof_wind", 0.08, "onset", "S10"],
+      ["S9+12", "sparkle", 0.2],
+      ["S10+6", "counter_tick", 0.1, "onset", "S11"],
+      ["S11+14", "drone_hit", 0.14],
+      ["S11+16", "switch_off", 0.16],
+      ["S12+10", "dread_drone", 0.1, "onset", "S13+28"],
+      ["S12+16", "big_step", 0.22],
+      ["S13+16", "heartbeat", 0.35]
+    ],
+    "repeats": [
+      {
+        "at": "S11+16",
+        "clip": "bulb_pop",
+        "n": 8,
+        "every": 2,
+        "gain": [0.06, 0.14],
+        "pitch": [0.85, 1.18],
+        "note": "city lights go out as air freezes"
+      }
+    ],
+    "music": {
+      "clip": "music",
+      "until": "S11"
+    },
+    "levels": {
+      "sfx_lu": -7.5,
+      "music_lu": -14.0
+    }
+  }
+}

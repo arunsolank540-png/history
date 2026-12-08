@@ -1,0 +1,596 @@
+{
+ "slug": "pause-everyone-full",
+ "title": "WHAT IF YOU COULD PAUSE EVERYONE ELSE?",
+ "fps": 30,
+ "total": 2068,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 89,
+   "t0": 0,
+   "t1": 89,
+   "line": "Aakhiri cookie gayab ho rahi hai."
+  },
+  {
+   "shot": "S2",
+   "a": 89,
+   "b": 103,
+   "t0": 0,
+   "t1": 14,
+   "line": "Pause.",
+   "look": "pause"
+  },
+  {
+   "shot": "S3",
+   "a": 103,
+   "b": 129,
+   "t0": 0,
+   "t1": 26,
+   "line": "Ab tumhari."
+  },
+  {
+   "shot": "S4",
+   "a": 129,
+   "b": 158,
+   "t0": 0,
+   "t1": 29,
+   "line": "Test ka time khatam."
+  },
+  {
+   "shot": "S5",
+   "a": 158,
+   "b": 199,
+   "t0": 0,
+   "t1": 41,
+   "line": "Pause. Jawab badal do.",
+   "look": "pause"
+  },
+  {
+   "shot": "S6",
+   "a": 199,
+   "b": 234,
+   "t0": 0,
+   "t1": 35,
+   "line": "Dost hanste hue ruk gaya."
+  },
+  {
+   "shot": "S7",
+   "a": 234,
+   "b": 313,
+   "t0": 0,
+   "t1": 79,
+   "line": "Pause. Dhool tak hawa mein jam gayi.",
+   "look": "pause"
+  },
+  {
+   "shot": "S8",
+   "a": 313,
+   "b": 389,
+   "t0": 0,
+   "t1": 76,
+   "line": "Kya hota agar tum sabko pause kar paate?"
+  },
+  {
+   "shot": "S9",
+   "a": 389,
+   "b": 442,
+   "t0": 0,
+   "t1": 53,
+   "line": "Mangalwar subah alarm baja."
+  },
+  {
+   "shot": "S10",
+   "a": 442,
+   "b": 531,
+   "t0": 0,
+   "t1": 89,
+   "line": "Tumne bas socha pause, aur poora ghar patthar ban gaya."
+  },
+  {
+   "shot": "S11",
+   "a": 531,
+   "b": 633,
+   "t0": 0,
+   "t1": 102,
+   "line": "Ek niyam: baaki sab jam jaate hain, par tum chalte rehte ho.",
+   "look": "pause"
+  },
+  {
+   "shot": "S12",
+   "a": 633,
+   "b": 722,
+   "t0": 0,
+   "t1": 89,
+   "line": "Shuru mein maza aata hai. Har din do ghante ki traffic bachat."
+  },
+  {
+   "shot": "S13",
+   "a": 722,
+   "b": 793,
+   "t0": 0,
+   "t1": 71,
+   "line": "Saal mein saat sau tees ghante free."
+  },
+  {
+   "shot": "S14",
+   "a": 793,
+   "b": 901,
+   "t0": 0,
+   "t1": 108,
+   "line": "Saare games khatam. Har kitab padh li. Koi rok nahi sakta."
+  },
+  {
+   "shot": "S15",
+   "a": 901,
+   "b": 940,
+   "t0": 0,
+   "t1": 39,
+   "line": "Par ek asli khatra hai."
+  },
+  {
+   "shot": "S16",
+   "a": 940,
+   "b": 1038,
+   "t0": 0,
+   "t1": 98,
+   "line": "Kamre ki hawa ke molecules paanch sau meter per second se chalte hain."
+  },
+  {
+   "shot": "S17",
+   "a": 1038,
+   "b": 1112,
+   "t0": 0,
+   "t1": 74,
+   "line": "Sound teen sau taintalis meter per second."
+  },
+  {
+   "shot": "S18",
+   "a": 1112,
+   "b": 1237,
+   "t0": 0,
+   "t1": 125,
+   "line": "Agar sab sach mein pause hua, to hawa lohe jaisi deewar ban jayegi."
+  },
+  {
+   "shot": "S19",
+   "a": 1237,
+   "b": 1321,
+   "t0": 0,
+   "t1": 84,
+   "line": "Na saans, na aawaz, na roshni.",
+   "look": "pause"
+  },
+  {
+   "shot": "S20",
+   "a": 1321,
+   "b": 1350,
+   "t0": 0,
+   "t1": 29,
+   "line": "Ye sach hai."
+  },
+  {
+   "shot": "S21",
+   "a": 1350,
+   "b": 1451,
+   "t0": 0,
+   "t1": 101,
+   "line": "Phir ek raat tum apni khidki se dekhte ho. Poora shehar jama hua hai."
+  },
+  {
+   "shot": "S22",
+   "a": 1451,
+   "b": 1502,
+   "t0": 0,
+   "t1": 51,
+   "line": "Siwaye saamne wali chhat par khade"
+  },
+  {
+   "shot": "S23",
+   "a": 1502,
+   "b": 1560,
+   "t0": 0,
+   "t1": 58,
+   "line": "us kaale suit wale aadmi ke."
+  },
+  {
+   "shot": "S24",
+   "a": 1560,
+   "b": 1614,
+   "t0": 0,
+   "t1": 54,
+   "line": "Neeche seedhiyon par tumhari",
+   "look": "pause"
+  },
+  {
+   "shot": "S25",
+   "a": 1614,
+   "b": 1682,
+   "t0": 0,
+   "t1": 68,
+   "line": "chhoti behan phisal kar girne wali hai."
+  },
+  {
+   "shot": "S26",
+   "a": 1682,
+   "b": 1748,
+   "t0": 0,
+   "t1": 66,
+   "line": "Par tumhari pause ghadi ab laal ho chuki hai,"
+  },
+  {
+   "shot": "S27",
+   "a": 1748,
+   "b": 1820,
+   "t0": 0,
+   "t1": 72,
+   "line": "aur woh suit wala darwaze tak aa gaya."
+  },
+  {
+   "shot": "S28",
+   "a": 1820,
+   "b": 1904,
+   "t0": 0,
+   "t1": 84,
+   "line": "Behan ko bachana hai, to abhi unpause karna hoga."
+  },
+  {
+   "shot": "S29",
+   "a": 1904,
+   "b": 1998,
+   "t0": 0,
+   "t1": 94,
+   "line": "Tum samay wapas chalu karoge ya khud bhagoge?"
+  },
+  {
+   "shot": "S30",
+   "a": 1998,
+   "b": 2068,
+   "t0": 0,
+   "t1": 70,
+   "line": "Comment mein batao. Part one."
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 12,
+   "len": 89,
+   "first": 0,
+   "line": "Aakhiri cookie gayab ho rahi hai.",
+   "note": "Mom reaches across kitchen island for the last cookie while Pip eyes it."
+  },
+  {
+   "id": "S2",
+   "size": "macro insert, top-down",
+   "key": 7,
+   "len": 14,
+   "first": 89,
+   "line": "Pause.",
+   "note": "Mom's rose sleeve frozen stiff; Pip's hoodie sleeve snatches the cookie."
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "key": 10,
+   "len": 26,
+   "first": 103,
+   "line": "Ab tumhari.",
+   "note": "Pip takes a smug bite while blurred Mom remains frozen reaching at empty plate."
+  },
+  {
+   "id": "S4",
+   "size": "wide, over-the-shoulder",
+   "key": 12,
+   "len": 29,
+   "first": 129,
+   "line": "Test ka time khatam.",
+   "note": "Over classmate shoulder: clock ticks 00:02, red X on board, Pip worried."
+  },
+  {
+   "id": "S5",
+   "size": "medium close-up",
+   "key": 14,
+   "len": 41,
+   "first": 158,
+   "line": "Pause. Jawab badal do.",
+   "note": "Frozen class behind Pip as his paper fills with A+ ticks and tag 56 pops with check."
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 14,
+   "len": 35,
+   "first": 199,
+   "line": "Dost hanste hue ruk gaya.",
+   "note": "Night lounge: Mo laughs on sofa with tilted mug while Pip watches."
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 14,
+   "len": 79,
+   "first": 234,
+   "line": "Pause. Dhool tak hawa mein jam gayi.",
+   "note": "Mo frozen mid-laugh with mug floating mid-air; Pip waves hand in front of Mo's face."
+  },
+  {
+   "id": "S8",
+   "size": "title, wide",
+   "key": 44,
+   "len": 76,
+   "first": 313,
+   "line": "Kya hota agar tum sabko pause kar paate?",
+   "note": "Pip on dusk rooftop over frozen city & birds; TitleCard WHAT IF YOU COULD PAUSE EVERYONE ELSE?"
+  },
+  {
+   "id": "S9",
+   "size": "macro insert",
+   "key": 16,
+   "len": 53,
+   "first": 389,
+   "line": "Mangalwar subah alarm baja.",
+   "note": "Tuesday morning alarm clock buzzing at 07:00 beside Pip's bed, lamp glowing warm."
+  },
+  {
+   "id": "S10",
+   "size": "medium",
+   "key": 32,
+   "len": 89,
+   "first": 442,
+   "line": "Tumne bas socha pause, aur poora ghar patthar ban gaya.",
+   "note": "Pip sits up in bed, thinks PAUSE, and dust + alarm vibrations lock dead in mid-air."
+  },
+  {
+   "id": "S11",
+   "size": "wide",
+   "key": 24,
+   "len": 102,
+   "first": 531,
+   "line": "Ek niyam: baaki sab jam jaate hain, par tum chalte rehte ho.",
+   "note": "Study: coffee mug frozen mid-fall beside desk, cat frozen mid-peek as Pip walks past freely."
+  },
+  {
+   "id": "S12",
+   "size": "schematic",
+   "key": 44,
+   "len": 89,
+   "first": 633,
+   "line": "Shuru mein maza aata hai. Har din do ghante ki traffic bachat.",
+   "note": "Blueprint schematic: +2H/DAY counts up to 730 FREE HOURS / YEAR."
+  },
+  {
+   "id": "S13",
+   "size": "medium",
+   "key": 20,
+   "len": 71,
+   "first": 722,
+   "line": "Saal mein saat sau tees ghante free.",
+   "note": "Study desk piled with towering books, finished stacks, and controller; Pip leaning back cool."
+  },
+  {
+   "id": "S14",
+   "size": "low angle",
+   "key": 18,
+   "len": 108,
+   "first": 793,
+   "line": "Saare games khatam. Har kitab padh li. Koi rok nahi sakta.",
+   "note": "Low angle against dusk sky: Pip arms raised celebrating with +730H float label & sparkles."
+  },
+  {
+   "id": "S15",
+   "size": "close-up",
+   "key": 16,
+   "len": 39,
+   "first": 901,
+   "line": "Par ek asli khatra hai.",
+   "note": "Pip stops smiling mid-step on the rooftop as an uneasy shadow crosses his face."
+  },
+  {
+   "id": "S16",
+   "size": "schematic",
+   "key": 50,
+   "len": 98,
+   "first": 940,
+   "line": "Kamre ki hawa ke molecules paanch sau meter per second se chalte hain.",
+   "note": "Kinetic schematic: room air molecules racing at 500 m/s (1,800 km/h) at 20°C."
+  },
+  {
+   "id": "S17",
+   "size": "schematic",
+   "key": 34,
+   "len": 74,
+   "first": 1038,
+   "line": "Sound teen sau taintalis meter per second.",
+   "note": "Sound wave 343 m/s snaps flat into a locked crimson grid: SOUND 0 DB."
+  },
+  {
+   "id": "S18",
+   "size": "medium",
+   "key": 26,
+   "len": 125,
+   "first": 1112,
+   "line": "Agar sab sach mein pause hua, to hawa lohe jaisi deewar ban jayegi.",
+   "note": "Pip slams against locked glowing red air-molecule barrier: AIR WALL, 0 M/S."
+  },
+  {
+   "id": "S19",
+   "size": "close-up",
+   "key": 26,
+   "len": 84,
+   "first": 1237,
+   "line": "Na saans, na aawaz, na roshni.",
+   "note": "City lights sweep out behind shocked Pip clutching chest; tags O2: 0 X and LIGHT: 0 X."
+  },
+  {
+   "id": "S20",
+   "size": "extreme close-up",
+   "key": 14,
+   "len": 29,
+   "first": 1321,
+   "line": "Ye sach hai.",
+   "note": "Extreme close-up of Pip's terrified eyes under crimson rim light."
+  },
+  {
+   "id": "S21",
+   "size": "over-the-shoulder",
+   "key": 24,
+   "len": 101,
+   "first": 1350,
+   "line": "Phir ek raat tum apni khidki se dekhte ho. Poora shehar jama hua hai.",
+   "note": "Over Pip's back at his night window: entire apartment block blacked out across the street."
+  },
+  {
+   "id": "S22",
+   "size": "wide",
+   "key": 22,
+   "len": 51,
+   "first": 1451,
+   "line": "Siwaye saamne wali chhat par khade",
+   "note": "Across the frozen dark rooftop, one figure in a dark suit stands completely unpaused."
+  },
+  {
+   "id": "S23",
+   "size": "close-up",
+   "key": 18,
+   "len": 58,
+   "first": 1502,
+   "line": "us kaale suit wale aadmi ke.",
+   "note": "The Suit slowly turns his head under crimson rim light, amber eyes glowing."
+  },
+  {
+   "id": "S24",
+   "size": "wide",
+   "key": 20,
+   "len": 54,
+   "first": 1560,
+   "line": "Neeche seedhiyon par tumhari",
+   "note": "Stairwell: little sister Sis frozen mid-slip tumbling halfway down the stairs behind dark banister."
+  },
+  {
+   "id": "S25",
+   "size": "close-up",
+   "key": 14,
+   "len": 68,
+   "first": 1614,
+   "line": "chhoti behan phisal kar girne wali hai.",
+   "note": "Close-up of Sis frozen mid-fall in shock, feet inches above stair tread."
+  },
+  {
+   "id": "S26",
+   "size": "macro insert",
+   "key": 24,
+   "len": 66,
+   "first": 1682,
+   "line": "Par tumhari pause ghadi ab laal ho chuki hai,",
+   "note": "Pip's red pause dial & PAUSE STABILITY gauge hitting 95% danger red."
+  },
+  {
+   "id": "S27",
+   "size": "medium",
+   "key": 24,
+   "len": 72,
+   "first": 1748,
+   "line": "aur woh suit wala darwaze tak aa gaya.",
+   "note": "Upper stairwell doorway swings open behind Pip as Suit steps inside."
+  },
+  {
+   "id": "S28",
+   "size": "close-up",
+   "key": 16,
+   "len": 84,
+   "first": 1820,
+   "line": "Behan ko bachana hai, to abhi unpause karna hoga.",
+   "note": "Pip torn between Suit behind him and Sis below; red sweat drop, urgent choice."
+  },
+  {
+   "id": "S29",
+   "size": "medium close-up",
+   "key": 24,
+   "len": 94,
+   "first": 1904,
+   "line": "Tum samay wapas chalu karoge ya khud bhagoge?",
+   "note": "Pip lunges forward reaching toward Sis to trigger UNPAUSE in a golden burst."
+  },
+  {
+   "id": "S30",
+   "size": "extreme close-up",
+   "key": 16,
+   "len": 70,
+   "first": 1998,
+   "line": "Comment mein batao. Part one.",
+   "note": "Suit's glowing amber eyes flare before cutting to black with PART 1 stamp."
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.45,
+   "f": 89
+  },
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.45,
+   "f": 158
+  },
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.45,
+   "f": 234
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.45,
+   "f": 313
+  },
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.5,
+   "f": 468
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.45,
+   "f": 1112
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 10,
+   "f": 1112
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.4,
+   "f": 1237
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.35,
+   "f": 1748
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.65,
+   "f": 1922
+  }
+ ],
+ "audio": {
+  "voice": "pause-everyone-full/voice.wav",
+  "sfx": "pause-everyone-full/sfx.wav",
+  "voiceVol": 0.8,
+  "sfxVol": 0.4198,
+  "music": "pause-everyone-full/music.wav",
+  "musicVol": 0.1067
+ }
+}

@@ -1,0 +1,56 @@
+name: Render Episode 2 Fast Mode
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'what-if-studio/**'
+      - '.github/workflows/render-ep2.yml'
+  workflow_dispatch:
+
+jobs:
+  render-ep2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            what-if-studio
+            .github/workflows/render-ep2.yml
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: what-if-studio/package-lock.json
+
+      - name: Install FFmpeg, Python numpy, and Chromium libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-numpy libnss3 libgbm1 libxshmfence1 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2
+          sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2
+
+      - name: Install dependencies, ensure Remotion browser, and typecheck
+        working-directory: what-if-studio
+        run: |
+          npm ci
+          npx remotion browser ensure
+          npm run typecheck
+
+      - name: Render and master Episode 2 (-14 LUFS)
+        working-directory: what-if-studio
+        run: |
+          python3 render-scripts/master.py pause-everyone-part2 --concurrency 4
+
+      - name: Upload Episode 2 MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ep2-pause-everyone-part2
+          path: |
+            what-if-studio/out/pause-everyone-part2/pause-everyone-part2-final.mp4
+            what-if-studio/out/pause-everyone-part2/report.json
+          retention-days: 7

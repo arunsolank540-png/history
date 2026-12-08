@@ -1,0 +1,304 @@
+{
+  "id": "PauseEveryoneFull",
+  "slug": "pause-everyone-full",
+  "topic": "What if you could pause everyone else? (Full 7-Beat Episode)",
+  "title": [
+    "WHAT IF YOU COULD",
+    "PAUSE EVERYONE ELSE?"
+  ],
+  "accent": "PAUSE",
+  "power": {
+    "word": "Pause",
+    "sound": "a sharp digital freeze click as everything locks motionless",
+    "look": "cool slate freeze grade, PAUSED chip, and a frozen 00:00 timer dial",
+    "rule": "Everyone and everything around you freezes completely except you."
+  },
+  "voice": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-lite-tts",
+    "voice": "Puck",
+    "style": "natural conversational Hindi YouTube Shorts explainer, clear standard Indian Hindi pronunciation, curious and engaging, steady crisp pace",
+    "transcribe_model": "gemini-3.5-transcribe",
+    "language": "hi-IN"
+  },
+  "script": [
+    {
+      "beat": "1 cold open, demo 1 (small and selfish)",
+      "tts": "आखिरी कुकी गायब हो रही है। पॉज़। अब तुम्हारी।",
+      "text": "Aakhiri cookie gayab ho rahi hai. Pause. Ab tumhari."
+    },
+    {
+      "beat": "1 cold open, demo 2 (useful)",
+      "tts": "टेस्ट का टाइम खत्म। पॉज़। जवाब बदल दो।",
+      "text": "Test ka time khatam. Pause. Jawab badal do."
+    },
+    {
+      "beat": "1 cold open, demo 3 (uncanny)",
+      "tts": "दोस्त हँसते हुए रुक गया। पॉज़। धूल तक हवा में जम गई।",
+      "text": "Dost hanste hue ruk gaya. Pause. Dhool tak hawa mein jam gayi."
+    },
+    {
+      "beat": "2 the premise (title card)",
+      "tts": "क्या होता अगर तुम सबको पॉज़ कर पाते?",
+      "text": "Kya hota agar tum sabko pause kar paate?"
+    },
+    {
+      "beat": "2 discovery and rules",
+      "tts": "मंगलवार सुबह अलार्म बजा। तुमने बस सोचा पॉज़, और पूरा घर पत्थर बन गया।",
+      "text": "Mangalwar subah alarm baja. Tumne bas socha pause, aur poora ghar patthar ban gaya."
+    },
+    {
+      "beat": "2 the rule",
+      "tts": "एक नियम: बाकी सब जम जाते हैं, पर तुम चलते रहते हो।",
+      "text": "Ek niyam: baaki sab jam jaate hain, par tum chalte rehte ho."
+    },
+    {
+      "beat": "3 the fun part with real arithmetic",
+      "tts": "शुरू में मज़ा आता है। हर दिन दो घंटे की ट्रैफिक बचत। साल में सात सौ तीस घंटे फ्री।",
+      "text": "Shuru mein maza aata hai. Har din do ghante ki traffic bachat. Saal mein saat sau tees ghante free."
+    },
+    {
+      "beat": "3 escalating wins",
+      "tts": "सारे गेम्स खत्म। हर किताब पढ़ ली। कोई रोक नहीं सकता।",
+      "text": "Saare games khatam. Har kitab padh li. Koi rok nahi sakta."
+    },
+    {
+      "beat": "4 the not-so-fun part: real physics",
+      "tts": "पर एक असली खतरा है। कमरे की हवा के अणु पाँच सौ मीटर प्रति सेकंड से चलते हैं।",
+      "text": "Par ek asli khatra hai. Kamre ki hawa ke molecules paanch sau meter per second se chalte hain."
+    },
+    {
+      "beat": "4 real physics consequence",
+      "tts": "ध्वनि तीन सौ तैंतालीस मीटर प्रति सेकंड। अगर सब सच में पॉज़ हुआ, तो हवा लोहे जैसी दीवार बन जाएगी।",
+      "text": "Sound teen sau taintalis meter per second. Agar sab sach mein pause hua, to hawa lohe jaisi deewar ban jayegi."
+    },
+    {
+      "beat": "4 verification line",
+      "tts": "न साँस, न आवाज़, न रोशनी। ये सच है।",
+      "text": "Na saans, na aawaz, na roshni. Ye sach hai."
+    },
+    {
+      "beat": "5 someone powerful notices (part a)",
+      "tts": "फिर एक रात तुम अपनी खिड़की से देखते हो। पूरा शहर जमा हुआ है।",
+      "text": "Phir ek raat tum apni khidki se dekhte ho. Poora shehar jama hua hai."
+    },
+    {
+      "beat": "5 someone powerful notices (part b)",
+      "tts": "सिवाय सामने वाली छत पर खड़े उस काले सूट वाले आदमी के।",
+      "text": "Siwaye saamne wali chhat par khade us kaale suit wale aadmi ke."
+    },
+    {
+      "beat": "6 moral choice with family (sis in danger)",
+      "tts": "नीचे सीढ़ियों पर तुम्हारी छोटी बहन फिसल कर गिरने वाली है।",
+      "text": "Neeche seedhiyon par tumhari chhoti behan phisal kar girne wali hai."
+    },
+    {
+      "beat": "6 confrontation",
+      "tts": "पर तुम्हारी पॉज़ घड़ी अब लाल हो चुकी है, और वो सूट वाला दरवाज़े तक आ गया।",
+      "text": "Par tumhari pause ghadi ab laal ho chuki hai, aur woh suit wala darwaze tak aa gaya."
+    },
+    {
+      "beat": "7 climax",
+      "tts": "बहन को बचाना है, तो अभी अनपॉज़ करना होगा।",
+      "text": "Behan ko bachana hai, to abhi unpause karna hoga."
+    },
+    {
+      "beat": "7 cliffhanger and comment question",
+      "tts": "तुम समय वापस चालू करोगे या खुद भागोगे? कमेंट में बताओ। पार्ट वन।",
+      "text": "Tum samay wapas chalu karoge ya khud bhagoge? Comment mein batao. Part one."
+    }
+  ],
+  "science": [
+    {
+      "claim": "Saving 2 hours of traffic per day equals 730 free hours per year.",
+      "working": "2 hours/day * 365 days/year = 730 hours/year.",
+      "source": "Arithmetic on the premise"
+    },
+    {
+      "claim": "Room-temperature air molecules move at ~500 m/s (~1,800 km/h) and sound travels at 343 m/s.",
+      "working": "From kinetic theory of gases, v_rms = sqrt(3RT/M). For dry air (M = 0.02897 kg/mol) at 20 C (293.15 K): sqrt(3 * 8.3145 * 293.15 / 0.02897) = 502.4 m/s (~500 m/s). Speed of sound in dry air at 20 C = 331.3 + 0.606*20 = 343.4 m/s (~343 m/s). Freezing all external molecules locks them at 0 m/s, stopping pressure propagation (sound), airflow (breathing), and photon propagation.",
+      "source": "OpenStax University Physics Vol. 2, Ch. 2 (Kinetic Theory of Gases); Vol. 1, Ch. 17 (Speed of Sound)"
+    }
+  ],
+  "gaps": {
+    "word": 0.1,
+    "comma": 0.18,
+    "sentence": 0.28,
+    "question": 0.42,
+    "pairs": {
+      "hai|Pause": 0.18,
+      "Pause|Ab": 0.28,
+      "tumhari|Test": 0.36,
+      "khatam|Pause": 0.18,
+      "Pause|Jawab": 0.28,
+      "do|Dost": 0.36,
+      "gaya|Pause": 0.18,
+      "Pause|Dhool": 0.28,
+      "gayi|Kya": 0.44,
+      "paate|Mangalwar": 0.44,
+      "gaya|Ek": 0.38,
+      "ho|Shuru": 0.42,
+      "free|Saare": 0.36,
+      "sakta|Par": 0.46,
+      "hai|Ye": 0.28,
+      "hai|Phir": 0.48,
+      "ke|Neeche": 0.42,
+      "gaya|Behan": 0.38,
+      "hoga|Tum": 0.42,
+      "batao|Part": 0.45
+    }
+  },
+  "shots": [
+    { "id": "S1", "size": "medium", "set": "kitchen", "key": 12, "note": "Mom reaches across kitchen island for the last cookie while Pip eyes it." },
+    { "id": "S2", "size": "macro insert, top-down", "set": "kitchen island", "key": 7, "note": "Mom's rose sleeve frozen stiff; Pip's hoodie sleeve snatches the cookie." },
+    { "id": "S3", "size": "close-up", "set": "kitchen", "key": 10, "note": "Pip takes a smug bite while blurred Mom remains frozen reaching at empty plate." },
+    { "id": "S4", "size": "wide, over-the-shoulder", "set": "classroom", "key": 12, "note": "Over classmate shoulder: clock ticks 00:02, red X on board, Pip worried." },
+    { "id": "S5", "size": "medium close-up", "set": "classroom", "key": 14, "note": "Frozen class behind Pip as his paper fills with A+ ticks and tag 56 pops with check." },
+    { "id": "S6", "size": "wide", "set": "lounge", "key": 14, "note": "Night lounge: Mo laughs on sofa with tilted mug while Pip watches." },
+    { "id": "S7", "size": "close-up", "set": "lounge", "key": 14, "note": "Mo frozen mid-laugh with mug floating mid-air; Pip waves hand in front of Mo's face." },
+    { "id": "S8", "size": "title, wide", "set": "rooftop", "key": 44, "note": "Pip on dusk rooftop over frozen city & birds; TitleCard WHAT IF YOU COULD PAUSE EVERYONE ELSE?" },
+    { "id": "S9", "size": "macro insert", "set": "bedroom (nightstand)", "key": 16, "note": "Tuesday morning alarm clock buzzing at 07:00 beside Pip's bed, lamp glowing warm." },
+    { "id": "S10", "size": "medium", "set": "bedroom", "key": 32, "note": "Pip sits up in bed, thinks PAUSE, and dust + alarm vibrations lock dead in mid-air." },
+    { "id": "S11", "size": "wide", "set": "study", "key": 24, "note": "Study: coffee mug frozen mid-fall beside desk, cat frozen mid-peek as Pip walks past freely." },
+    { "id": "S12", "size": "schematic", "set": "schematic", "key": 44, "note": "Blueprint schematic: +2H/DAY counts up to 730 FREE HOURS / YEAR." },
+    { "id": "S13", "size": "medium", "set": "study", "key": 20, "note": "Study desk piled with towering books, finished stacks, and controller; Pip leaning back cool." },
+    { "id": "S14", "size": "low angle", "set": "rooftop", "key": 18, "note": "Low angle against dusk sky: Pip arms raised celebrating with +730H float label & sparkles." },
+    { "id": "S15", "size": "close-up", "set": "rooftop", "key": 16, "note": "Pip stops smiling mid-step on the rooftop as an uneasy shadow crosses his face." },
+    { "id": "S16", "size": "schematic", "set": "schematic", "key": 50, "note": "Kinetic schematic: room air molecules racing at 500 m/s (1,800 km/h) at 20°C." },
+    { "id": "S17", "size": "schematic", "set": "schematic", "key": 34, "note": "Sound wave 343 m/s snaps flat into a locked crimson grid: SOUND 0 DB." },
+    { "id": "S18", "size": "medium", "set": "rooftop (red)", "key": 26, "note": "Pip slams against locked glowing red air-molecule barrier: AIR WALL, 0 M/S." },
+    { "id": "S19", "size": "close-up", "set": "rooftop (red)", "key": 26, "note": "City lights sweep out behind shocked Pip clutching chest; tags O2: 0 X and LIGHT: 0 X." },
+    { "id": "S20", "size": "extreme close-up", "set": "rooftop (red)", "key": 14, "note": "Extreme close-up of Pip's terrified eyes under crimson rim light." },
+    { "id": "S21", "size": "over-the-shoulder", "set": "apartments", "key": 24, "note": "Over Pip's back at his night window: entire apartment block blacked out across the street." },
+    { "id": "S22", "size": "wide", "set": "rooftop (red)", "key": 22, "note": "Across the frozen dark rooftop, one figure in a dark suit stands completely unpaused." },
+    { "id": "S23", "size": "close-up", "set": "rooftop (red)", "key": 18, "note": "The Suit slowly turns his head under crimson rim light, amber eyes glowing." },
+    { "id": "S24", "size": "wide", "set": "stairwell", "key": 20, "note": "Stairwell: little sister Sis frozen mid-slip tumbling halfway down the stairs behind dark banister." },
+    { "id": "S25", "size": "close-up", "set": "stairwell", "key": 14, "note": "Close-up of Sis frozen mid-fall in shock, feet inches above stair tread." },
+    { "id": "S26", "size": "macro insert", "set": "stairwell (HUD)", "key": 24, "note": "Pip's red pause dial & PAUSE STABILITY gauge hitting 95% danger red." },
+    { "id": "S27", "size": "medium", "set": "stairwell", "key": 24, "note": "Upper stairwell doorway swings open behind Pip as Suit steps inside." },
+    { "id": "S28", "size": "close-up", "set": "stairwell", "key": 16, "note": "Pip torn between Suit behind him and Sis below; red sweat drop, urgent choice." },
+    { "id": "S29", "size": "medium close-up", "set": "stairwell", "key": 24, "note": "Pip lunges forward reaching toward Sis to trigger UNPAUSE in a golden burst." },
+    { "id": "S30", "size": "extreme close-up", "set": "rooftop (red)", "key": 16, "note": "Suit's glowing amber eyes flare before cutting to black with PART 1 stamp." }
+  ],
+  "edit": [
+    { "shot": "S1", "at": "Aakhiri" },
+    { "shot": "S2", "at": "Pause", "look": "pause" },
+    { "shot": "S3", "at": "Ab" },
+    { "shot": "S4", "at": "Test" },
+    { "shot": "S5", "at": "Pause", "look": "pause" },
+    { "shot": "S6", "at": "Dost" },
+    { "shot": "S7", "at": "Pause", "look": "pause" },
+    { "shot": "S8", "at": "Kya" },
+    { "shot": "S9", "at": "Mangalwar" },
+    { "shot": "S10", "at": "Tumne" },
+    { "shot": "S11", "at": "Ek", "look": "pause" },
+    { "shot": "S12", "at": "Shuru" },
+    { "shot": "S13", "at": "Saal" },
+    { "shot": "S14", "at": "Saare" },
+    { "shot": "S15", "at": "Par" },
+    { "shot": "S16", "at": "Kamre" },
+    { "shot": "S17", "at": "Sound" },
+    { "shot": "S18", "at": "Agar" },
+    { "shot": "S19", "at": "Na", "look": "pause" },
+    { "shot": "S20", "at": "Ye" },
+    { "shot": "S21", "at": "Phir" },
+    { "shot": "S22", "at": "Siwaye" },
+    { "shot": "S23", "at": "us" },
+    { "shot": "S24", "at": "Neeche", "look": "pause" },
+    { "shot": "S25", "at": "chhoti" },
+    { "shot": "S26", "at": "Par" },
+    { "shot": "S27", "at": "aur" },
+    { "shot": "S28", "at": "Behan" },
+    { "shot": "S29", "at": "Tum" },
+    { "shot": "S30", "at": "Comment" }
+  ],
+  "fx": [
+    { "at": "S2", "kind": "flash", "color": "#DDF2FF", "o": 0.45 },
+    { "at": "S5", "kind": "flash", "color": "#DDF2FF", "o": 0.45 },
+    { "at": "S7", "kind": "flash", "color": "#DDF2FF", "o": 0.45 },
+    { "at": "S8", "kind": "flash", "color": "#FFF3DC", "o": 0.45 },
+    { "at": "S10+26", "kind": "flash", "color": "#DDF2FF", "o": 0.5 },
+    { "at": "S18", "kind": "flash", "color": "#FF3344", "o": 0.45 },
+    { "at": "S18", "kind": "shake", "len": 10, "amp": 10 },
+    { "at": "S19", "kind": "flash", "color": "#FF3344", "o": 0.4 },
+    { "at": "S27", "kind": "flash", "color": "#FF3344", "o": 0.35 },
+    { "at": "S29+18", "kind": "flash", "color": "#FFF3DC", "o": 0.65 }
+  ],
+  "cast": ["Pip (hoodie)", "Mom", "Mo", "Sis", "Suit"],
+  "sound": {
+    "clips": {
+      "room_tone": ["quiet indoor room tone in the evening, faint distant city hum, no voices", 12.5],
+      "roof_wind": ["a gentle evening breeze on a city rooftop, distant traffic", 7.0],
+      "music": ["playful quirky cartoon background music, pizzicato strings, glockenspiel and soft bass, light and curious, 110 bpm, no vocals", 17.0],
+      "copy_click": ["a crisp satisfying computer copy click with a tiny soft digital chime, short", 0.5],
+      "cookie_crunch": ["one crunchy bite into a chocolate chip cookie, close up", 0.6],
+      "pop": ["a cartoon speech bubble pop, short and bright", 0.5],
+      "sparkle": ["a short bright magical sparkle twinkle, cartoon", 0.8],
+      "class_murmur": ["a quiet classroom murmur, kids whispering, chairs shuffling", 2.0],
+      "ding": ["a correct answer ding, bright bell chime", 0.8],
+      "title_boom": ["a cinematic whoosh rising into a deep boom impact", 1.6],
+      "counter_tick": ["a fast mechanical counter ticking up rapidly, digits rolling over, getting faster", 1.6],
+      "drone_hit": ["a dark ominous low drone hit, deep cinematic horror sting", 2.6],
+      "dread_drone": ["a very low quiet unsettling sub bass drone swelling slowly, dread, no melody", 2.5],
+      "heartbeat": ["one single deep slow human heartbeat thump, close and low", 0.7],
+      "big_step": ["a cartoon exaggerated careful tiptoe step, light airy whoosh", 0.7],
+      "bulb_pop": ["a small light bulb popping out, a tiny glass tink and fizz", 0.5],
+      "switch_off": ["a heavy electrical breaker switching off with a dull clunk", 0.5],
+      "door_creak": ["an old wooden bedroom door creaking slowly open in a silent house, one long low creak", 1.3],
+      "paper_land": ["a thick stack of paper sheets dropped flat on a wooden desk, a soft slap and rustle", 0.7],
+      "gasp": ["two young people gasping in surprise at the same moment, cartoon, short", 0.8]
+    },
+    "events": [
+      ["S1", "room_tone", 0.06, "onset", "S8"],
+      ["S2+8", "copy_click", 0.35],
+      ["S2+11", "pop", 0.25],
+      ["S3+10", "cookie_crunch", 0.32],
+      ["S3+15", "sparkle", 0.18],
+      ["S4", "class_murmur", 0.08, "onset", "S5"],
+      ["S5+10", "copy_click", 0.35],
+      ["S5+16", "ding", 0.32],
+      ["S7+10", "copy_click", 0.35],
+      ["S8+2", "title_boom", 0.13, "peak"],
+      ["S8", "roof_wind", 0.08, "onset", "S9"],
+      ["S9+4", "ding", 0.25],
+      ["S10+24", "copy_click", 0.35],
+      ["S11", "room_tone", 0.06, "onset", "S14"],
+      ["S12+8", "counter_tick", 0.1, "onset", "S13"],
+      ["S13+6", "paper_land", 0.3],
+      ["S14+10", "sparkle", 0.22],
+      ["S16+10", "counter_tick", 0.1, "onset", "S17"],
+      ["S17+12", "switch_off", 0.2],
+      ["S18", "drone_hit", 0.18],
+      ["S19+10", "switch_off", 0.13],
+      ["S20+6", "heartbeat", 0.18],
+      ["S21", "roof_wind", 0.07, "onset", "S24"],
+      ["S22+4", "dread_drone", 0.07, "onset", "S24"],
+      ["S23+8", "heartbeat", 0.12],
+      ["S24+8", "gasp", 0.16],
+      ["S27+4", "door_creak", 0.14, "onset", "S28"],
+      ["S27+12", "big_step", 0.18],
+      ["S28+8", "heartbeat", 0.16],
+      ["S29+18", "copy_click", 0.35],
+      ["S30+8", "drone_hit", 0.14]
+    ],
+    "repeats": [
+      {
+        "at": "S19+10",
+        "clip": "bulb_pop",
+        "n": 8,
+        "every": 2,
+        "gain": [0.04, 0.1],
+        "pitch": [0.85, 1.18],
+        "note": "city lights die as air locks"
+      }
+    ],
+    "music": {
+      "clip": "music",
+      "until": "S18"
+    },
+    "levels": {
+      "sfx_lu": -9.5,
+      "music_lu": -14.5
+    }
+  }
+}

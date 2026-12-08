@@ -1,0 +1,287 @@
+{
+ "slug": "pause-everyone",
+ "title": "WHAT IF YOU COULD PAUSE EVERYONE ELSE?",
+ "fps": 30,
+ "total": 700,
+ "segments": [
+  {
+   "shot": "S1",
+   "a": 0,
+   "b": 71,
+   "t0": 0,
+   "t1": 71,
+   "line": "Aakhiri cookie gayab ho rahi hai."
+  },
+  {
+   "shot": "S2",
+   "a": 71,
+   "b": 88,
+   "t0": 0,
+   "t1": 17,
+   "line": "Pause.",
+   "look": "pause"
+  },
+  {
+   "shot": "S3",
+   "a": 88,
+   "b": 114,
+   "t0": 0,
+   "t1": 26,
+   "line": "Ab tumhari."
+  },
+  {
+   "shot": "S4",
+   "a": 114,
+   "b": 144,
+   "t0": 0,
+   "t1": 30,
+   "line": "Test ka time khatam."
+  },
+  {
+   "shot": "S5",
+   "a": 144,
+   "b": 193,
+   "t0": 0,
+   "t1": 49,
+   "line": "Pause. Jawab badal do.",
+   "look": "pause"
+  },
+  {
+   "shot": "S6",
+   "a": 193,
+   "b": 231,
+   "t0": 0,
+   "t1": 38,
+   "line": "Dost hanste hue ruk gaya."
+  },
+  {
+   "shot": "S7",
+   "a": 231,
+   "b": 291,
+   "t0": 0,
+   "t1": 60,
+   "line": "Pause. Hawa tak jam gayi.",
+   "look": "pause"
+  },
+  {
+   "shot": "S8",
+   "a": 291,
+   "b": 374,
+   "t0": 0,
+   "t1": 83,
+   "line": "Kya hota agar tum sabko pause kar paate?"
+  },
+  {
+   "shot": "S9",
+   "a": 374,
+   "b": 413,
+   "t0": 0,
+   "t1": 39,
+   "line": "Bilkul kamaal, hai na?"
+  },
+  {
+   "shot": "S10",
+   "a": 413,
+   "b": 516,
+   "t0": 0,
+   "t1": 103,
+   "line": "Par hawa ke molecules paanch sau meter per second se chalte hain."
+  },
+  {
+   "shot": "S11",
+   "a": 516,
+   "b": 632,
+   "t0": 0,
+   "t1": 116,
+   "line": "Sab pause, to saans aur roshni band. Ye sach hai.",
+   "look": "pause"
+  },
+  {
+   "shot": "S12",
+   "a": 632,
+   "b": 658,
+   "t0": 0,
+   "t1": 26,
+   "line": "Par ruko... woh peeche"
+  },
+  {
+   "shot": "S13",
+   "a": 658,
+   "b": 700,
+   "t0": 0,
+   "t1": 42,
+   "line": "kaun hila?"
+  }
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "size": "medium",
+   "key": 12,
+   "len": 71,
+   "first": 0,
+   "line": "Aakhiri cookie gayab ho rahi hai.",
+   "note": "Mom reaches across the kitchen island for the last chocolate chip cookie while Pip watches from the left."
+  },
+  {
+   "id": "S2",
+   "size": "macro insert, top-down",
+   "key": 9,
+   "len": 17,
+   "first": 71,
+   "line": "Pause.",
+   "note": "Mom's frozen hand hovers beside the plate while Pip's sleeve reaches in and snatches the cookie."
+  },
+  {
+   "id": "S3",
+   "size": "close-up",
+   "key": 10,
+   "len": 26,
+   "first": 88,
+   "line": "Ab tumhari.",
+   "note": "Pip takes a smug bite of the stolen cookie while blurred Mom stays frozen reaching at the empty plate."
+  },
+  {
+   "id": "S4",
+   "size": "wide, over-the-shoulder",
+   "key": 12,
+   "len": 30,
+   "first": 114,
+   "line": "Test ka time khatam.",
+   "note": "Over a classmate's shoulder: the test clock ticks out, wrong cross on the board, Pip worried at his desk."
+  },
+  {
+   "id": "S5",
+   "size": "medium close-up",
+   "key": 14,
+   "len": 49,
+   "first": 144,
+   "line": "Pause. Jawab badal do.",
+   "note": "Class frozen behind Pip as his paper fills with green ticks and A+, tag 56 pops on with check mark."
+  },
+  {
+   "id": "S6",
+   "size": "wide",
+   "key": 14,
+   "len": 38,
+   "first": 193,
+   "line": "Dost hanste hue ruk gaya.",
+   "note": "Night lounge lit by TV and moon: Mo laughs on the sofa with a mug while the cat rests."
+  },
+  {
+   "id": "S7",
+   "size": "close-up",
+   "key": 14,
+   "len": 60,
+   "first": 231,
+   "line": "Pause. Hawa tak jam gayi.",
+   "note": "Mo frozen mid-laugh with his mug tilted in mid-air; Pip waves a mitten right in front of Mo's face while dust specks hang still."
+  },
+  {
+   "id": "S8",
+   "size": "title, wide",
+   "key": 44,
+   "len": 83,
+   "first": 291,
+   "line": "Kya hota agar tum sabko pause kar paate?",
+   "note": "Pip on the dusk rooftop parapet looking over the frozen city and birds mid-flight; title card WHAT IF YOU COULD PAUSE EVERYONE ELSE?"
+  },
+  {
+   "id": "S9",
+   "size": "low angle",
+   "key": 18,
+   "len": 39,
+   "first": 374,
+   "line": "Bilkul kamaal, hai na?",
+   "note": "Looking up at Pip against the warm dusk sky, arms raised happily with sparkles."
+  },
+  {
+   "id": "S10",
+   "size": "schematic",
+   "key": 46,
+   "len": 103,
+   "first": 413,
+   "line": "Par hawa ke molecules paanch sau meter per second se chalte hain.",
+   "note": "Blueprint schematic of room air molecules racing at 500 m/s with velocity arrows."
+  },
+  {
+   "id": "S11",
+   "size": "close-up",
+   "key": 28,
+   "len": 116,
+   "first": 516,
+   "line": "Sab pause, to saans aur roshni band. Ye sach hai.",
+   "note": "The sky turns crimson and city lights sweep out; air speed hits 0 m/s and O2: BLOCKED flashes while Pip gasps in shock."
+  },
+  {
+   "id": "S12",
+   "size": "over-the-shoulder",
+   "key": 22,
+   "len": 26,
+   "first": 632,
+   "line": "Par ruko... woh peeche",
+   "note": "Over Pip's frozen shoulder: across the red rooftop, a dark figure in a suit is NOT frozen and steps forward."
+  },
+  {
+   "id": "S13",
+   "size": "extreme close-up",
+   "key": 18,
+   "len": 42,
+   "first": 658,
+   "line": "kaun hila?",
+   "note": "The figure in the suit under red rim light, amber eyes glowing as he steps closer before cutting to black."
+  }
+ ],
+ "fx": [
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.45,
+   "f": 71
+  },
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.45,
+   "f": 144
+  },
+  {
+   "kind": "flash",
+   "color": "#DDF2FF",
+   "o": 0.45,
+   "f": 231
+  },
+  {
+   "kind": "flash",
+   "color": "#FFF3DC",
+   "o": 0.45,
+   "f": 291
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.55,
+   "f": 516
+  },
+  {
+   "kind": "shake",
+   "len": 10,
+   "amp": 10,
+   "f": 516
+  },
+  {
+   "kind": "flash",
+   "color": "#FF3344",
+   "o": 0.35,
+   "f": 658
+  }
+ ],
+ "audio": {
+  "voiceVol": 0.8,
+  "sfxVol": 0.4933,
+  "musicVol": 0.1343,
+  "voice": "pause-everyone/voice.wav",
+  "sfx": "pause-everyone/sfx.wav",
+  "music": "pause-everyone/music.wav"
+ }
+}
