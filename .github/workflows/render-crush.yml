@@ -1,0 +1,109 @@
+name: Render CrushSync Part 1
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'crush-sync-studio/**'
+      - '.github/workflows/render-crush.yml'
+  workflow_dispatch:
+
+jobs:
+  render-chunk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: true
+      matrix:
+        include:
+          - id: 0
+            frames: 0-2499
+          - id: 1
+            frames: 2500-4999
+          - id: 2
+            frames: 5000-7499
+          - id: 3
+            frames: 7500-9999
+          - id: 4
+            frames: 10000-12499
+          - id: 5
+            frames: 12500-14984
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            crush-sync-studio
+            .github/workflows/render-crush.yml
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: crush-sync-studio/package-lock.json
+
+      - name: Install Chromium system libraries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libnss3 libgbm1 libxshmfence1 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2
+          sudo apt-get install -y -qq libasound2t64 || sudo apt-get install -y -qq libasound2
+
+      - name: Install dependencies, ensure Remotion browser, and typecheck
+        working-directory: crush-sync-studio
+        run: |
+          npm ci
+          npx remotion browser ensure
+          npm run typecheck
+
+      - name: Render chunk ${{ matrix.id }} (${{ matrix.frames }})
+        working-directory: crush-sync-studio
+        run: |
+          mkdir -p out/crush-sync/chunks
+          npx remotion render src/index.ts CrushSync out/crush-sync/chunks/chunk-${{ matrix.id }}.mp4 --frames=${{ matrix.frames }} --concurrency=4 --muted --crf=18 --log=error
+
+      - name: Upload chunk ${{ matrix.id }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: crush-chunk-${{ matrix.id }}
+          path: crush-sync-studio/out/crush-sync/chunks/chunk-${{ matrix.id }}.mp4
+          retention-days: 2
+
+  merge:
+    needs: render-chunk
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            crush-sync-studio
+            .github/workflows/render-crush.yml
+
+      - name: Install FFmpeg and Python numpy
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg python3-numpy
+
+      - name: Download all 6 chunks
+        uses: actions/download-artifact@v4
+        with:
+          pattern: crush-chunk-*
+          merge-multiple: true
+          path: crush-sync-studio/chunks
+
+      - name: Merge chunks and master audio (-14 LUFS)
+        working-directory: crush-sync-studio
+        run: |
+          python3 render-scripts/merge_crush.py crush-sync $(find chunks -name 'chunk-*.mp4' | sort -V)
+
+      - name: Upload final Episode 3 MP4 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: crush-sync-part1
+          path: |
+            crush-sync-studio/out/crush-sync/crush-sync-final.mp4
+            crush-sync-studio/out/crush-sync/report.json
+          retention-days: 7

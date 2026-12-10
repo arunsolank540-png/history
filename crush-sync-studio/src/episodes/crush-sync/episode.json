@@ -1,0 +1,1421 @@
+{
+  "id": "CrushSync",
+  "slug": "crush-sync",
+  "topic": "What if your crush felt everything you feel? (Part 1 — 5-Minute Thriller)",
+  "title": [
+    "WHAT IF YOUR CRUSH FELT",
+    "EVERYTHING YOU FEEL?"
+  ],
+  "accent": "EVERYTHING",
+  "power": {
+    "word": "Sync",
+    "sound": "deep close heartbeat thumps layered over moody late-night lo-fi piano",
+    "look": "dark rose-amber pulse aura vs crisp electric-cyan nerve ripples",
+    "rule": "Every surge in heartbeat, cold chill, physical burn, and skin touch transmits two ways at 100% intensity."
+  },
+  "voice": {
+    "provider": "gemini",
+    "model": "gemini-3.8-flash-lite-tts",
+    "voice": "Puck",
+    "style": "calm, intimate, suspenseful Hinglish storytelling pace",
+    "transcribe_model": "gemini-3.5-transcribe",
+    "language": "hi-IN"
+  },
+  "lead": 2,
+  "tail": 1.6,
+  "script": [
+    {
+      "beat": "1a cold open premise",
+      "tts": "इमेजिन करो… एक सुबह उठो और पता चले कि जो लड़की तुम्हें महीनों से पसंद है, उसको बिल्कुल वही फील हो रहा है जो तुम्हें हो रहा है।",
+      "text": "Imagine karo… ek subah utho aur pata chale ki jo ladki tumhe mahino se pasand hai, usko bilkul wahi feel ho raha hai jo tumhe ho raha hai."
+    },
+    {
+      "beat": "1b tuesday dark room",
+      "tts": "मंगलवार की सुबह है। सात बजे का अलार्म। कमरा अभी भी डार्क है।",
+      "text": "Tuesday morning hai. Saat baje ka alarm. Kamra abhi bhi dark hai."
+    },
+    {
+      "beat": "1c intense dream rush",
+      "tts": "तुम्हारी आँखें धीरे से खुलती हैं। किसी अजीब और गहरे सपने के बाद पूरी बॉडी गरम लग रही है। दिल एक सौ चालीस की स्पीड पर धड़क रहा है।",
+      "text": "Tumhari aankhein dheere se khulti hain. Kisi ajeeb aur gahre sapne ke baad poori body garam lag rahi hai. Dil ek sau chalis ki speed par dhadak raha hai."
+    },
+    {
+      "beat": "1d door locked smirk",
+      "tts": "चेहरे पर एक हल्की सी शरारती मुस्कान आ जाती है। तुम दरवाज़ा चेक करते हो। लॉक्ड है।",
+      "text": "Chehre pe ek halki si shararti smile aa jaati hai. Tum door check karte ho. Locked hai."
+    },
+    {
+      "beat": "1e cold shower reset",
+      "tts": "बेड से उठकर सीधे बाथरूम में जाते हो और होश में आने के लिए बर्फ जैसा ठंडा शॉवर खोल देते हो। एक झटके में ठंडा पानी, गहरी साँस, और थोड़ा सुकून।",
+      "text": "Bed se uthkar seedhe bathroom mein jaate ho aur hosh mein aane ke liye barf jaisa thanda shower khol dete ho. Ek jhatke mein thanda paani, gehri saans, aur thoda sukoon."
+    },
+    {
+      "beat": "1f city other side freeze",
+      "tts": "पर सिटी के दूसरे साइड, ठीक उसी सेकंड, तुम्हारी क्रश अपने बेड पर अचानक फ्रीज़ हो जाती है।",
+      "text": "Par city ke doosre side, theek usi second, tumhari crush apne bed pe suddenly freeze ho jaati hai."
+    },
+    {
+      "beat": "1g breath catches",
+      "tts": "उसकी साँस बीच में ही अटक जाती है। कमरे में एसी बंद है, फिर भी सीने में तेज़ धड़कन और पूरी बॉडी में बर्फ जैसी ठंडी झुरझुरी।",
+      "text": "Uski saans beech mein hi atak jaati hai. Kamre mein AC band hai, phir bhi seene mein tez dhadkan aur poori body mein barf jaisi thandi jhurjhuri."
+    },
+    {
+      "beat": "1h flushed shock",
+      "tts": "वह बेडशीट को कसकर पकड़ लेती है और उठकर बैठ जाती है। कन्फ्यूज़्ड, थोड़ी फ्लश्ड। वॉट द हेल।",
+      "text": "Woh bedsheet ko tight pakad leti hai aur uth ke baith jaati hai. Confused, thodi flushed. What the hell."
+    },
+    {
+      "beat": "1i clueless calm",
+      "tts": "तुम्हें अभी कुछ भी पता नहीं। तुम बस आराम से टॉवल लेकर अपना टाइम ले रहे हो।",
+      "text": "Tumhe abhi kuch bhi pata nahi. Tum bas aaraam se towel lekar apna time le rahe ho."
+    },
+    {
+      "beat": "1j title hook",
+      "tts": "क्या होता अगर तुम्हारी क्रश वह सब फील करे, जो तुम फील करते हो?",
+      "text": "Kya hota agar tumhari crush woh sab feel kare, jo tum feel karte ho?"
+    },
+    {
+      "beat": "2a college arrival",
+      "tts": "नौ बजे कॉलेज पहुँचते हो। सुबह वाली अजीब बेचैनी और तेज़ धड़कन अभी भी दिमाग में घूम रही है।",
+      "text": "Nau baje college pahuchte ho. Subah wali ajeeb bechaini aur tez dhadkan abhi bhi dimaag mein ghoom rahi hai."
+    },
+    {
+      "beat": "2b aarav banter",
+      "tts": "सीढ़ियों के पास तुम्हारा बेस्ट फ्रेंड आरव कॉफी लेकर खड़ा है। वह तुम्हारा चेहरा देखकर बोलता है, ब्रो, तूने सोया नहीं क्या? फेस देख के लग रहा है।",
+      "text": "Stairs ke paas best friend Aarav coffee lekar khada hai. Woh tumhara face dekh ke bolta hai, Bro, tune soya nahi kya? Face dekh ke lag raha hai."
+    },
+    {
+      "beat": "2c shut up",
+      "tts": "तुम जल्दी से बात टालते हो। शट अप यार, कुछ नहीं हुआ।",
+      "text": "Tum jaldi se baat taalte ho. Shut up yaar, kuch nahi hua."
+    },
+    {
+      "beat": "2d white kurti entrance",
+      "tts": "तभी कॉरिडोर के गेट से तुम्हारी क्रश अंदर आती है। व्हाइट कुर्ती, खुले बाल, और वही शांत चेहरा जो हमेशा तुम्हारा सारा कंसंट्रेशन खराब कर देता है।",
+      "text": "Tabhi corridor ke gate se tumhari crush andar aati hai. White kurti, khule baal, aur wohi calm face jo hamesha concentration kharab kar deta hai."
+    },
+    {
+      "beat": "2e extra look aarav smirk",
+      "tts": "तुम्हारी नज़र उस पर एक सेकंड ज़्यादा रुक जाती है। आरव तुरंत नोटिस करता है और एक शरारती स्माइल मारता है।",
+      "text": "Nazar uspe ek second zyada ruk jaati hai. Aarav notice karta hai aur ek naughty smirk maarta hai."
+    },
+    {
+      "beat": "2f eyes meet sudden flash",
+      "tts": "तभी उसकी नज़र सीधे तुमसे मिलती है। एक सेकंड के लिए उसका पूरा एक्सप्रेशन बदल जाता है। जैसे उसे सुबह वाली कोई अजीब बात अचानक याद आ गई हो जो नहीं आनी चाहिए थी।",
+      "text": "Uski nazar tumse milti hai. Ek second ke liye uska expression change hota hai. Jaise kuch yaad aa gaya ho jo nahi aana chahiye tha."
+    },
+    {
+      "beat": "2g looks away quickly",
+      "tts": "उसके गाल हल्के लाल होते हैं, और वह तुरंत नज़र हटा कर क्लास में चली जाती है।",
+      "text": "Uske gaal halke laal hote hain, aur woh turant nazar hata leti hai."
+    },
+    {
+      "beat": "3a teacher punishment",
+      "tts": "दोपहर के लेक्चर में पहला असली सबूत मिलता है। क्लास में लेट आने के लिए टीचर सबके सामने पंद्रह पुशअप्स की सज़ा सुनाता है।",
+      "text": "Lecture mein pehla real proof milta hai. Class mein teacher late aane ke liye pandrah push-ups karwata hai."
+    },
+    {
+      "beat": "3b drop one two three",
+      "tts": "तुम क्लास के सामने नीचे ड्रॉप होते हो। एक। दो। तीन।",
+      "text": "Neeche drop hote ho. One. Two. Three."
+    },
+    {
+      "beat": "3c burn builds",
+      "tts": "आठ पुशअप्स तक आते-आते आर्म्स और शोल्डर्स में तेज़ जलन होने लगती है। माथे पर पसीना आ चुका है, हर काउंट भारी लग रहा है।",
+      "text": "Aath push-ups tak arms jalne lagte hain. Maathe par pasina aa chuka hai, har count bhaari lag raha hai."
+    },
+    {
+      "beat": "3d crush grips desk",
+      "tts": "और ठीक उसी वक्त रूम के दूसरे साइड, बिना कोई वजह, उसकी उंगलियाँ डेस्क की लकड़ी में धँस जाती हैं।",
+      "text": "Room ke doosre side uski ungliyan desk mein ghus jaati hain."
+    },
+    {
+      "beat": "3e shoulders tight cheek bite",
+      "tts": "उसके शोल्डर्स अपने-आप टाइट हो जाते हैं। दर्द और गर्मी छिपाने के लिए वह अपने चीक के अंदर कसकर काट लेती है। साँस बिल्कुल तुम्हारी स्पीड से चल रही है।",
+      "text": "Shoulders tight ho jaate hain. Dard aur garmi chhupane ke liye woh apne cheek ke andar kaat leti hai. Saans bilkul tumhari speed se chal rahi hai."
+    },
+    {
+      "beat": "3f pushup finish vanish",
+      "tts": "चौदह… पंद्रह। जैसे ही तुम आखिरी पुशअप फिनिश करके खड़े होते हो, उसके आर्म्स का सारा दर्द बिल्कुल उसी सेकंड खत्म हो जाता है।",
+      "text": "Chaudah… pandrah. Jab tum finish karke khade hote ho, uske arms ka dard bilkul usi second khatam ho jata hai."
+    },
+    {
+      "beat": "3g eyes lock known",
+      "tts": "वह साँस छोड़ती है और उसकी आँखें सीधे तुम पर टिक जाती हैं। कोई डाउट नहीं बचा। उसे पता चल गया है।",
+      "text": "Woh saans chhodti hai aur uski aankhein seedhi tumpe tik jaati hain. Usse pata chal gaya hai."
+    },
+    {
+      "beat": "4a pulls behind sports building",
+      "tts": "आखिरी बेल बजते ही वह एक पल भी वेट नहीं करती। सीधा हाथ पकड़ कर पुरानी स्पोर्ट्स बिल्डिंग के पीछे खींच लेती है।",
+      "text": "Woh wait nahi karti. Last bell bajte hi purani sports building ke peeche kheench leti hai."
+    },
+    {
+      "beat": "4b leo answer de",
+      "tts": "वह तुम्हारे ठीक सामने खड़ी है, आँखों में सवाल और गुस्सा दोनों। सुबह जो फील हुआ था… वह तुम्हें भी हुआ था ना? तुम चुप रहते हो। लियो। आंसर दे।",
+      "text": "Subah jo feel hua tha… woh tumhe bhi hua tha na? Tum chup rehte ho. Leo. Answer de."
+    },
+    {
+      "beat": "4c mutual confession",
+      "tts": "तुम उसकी तरफ देखते हो। तुम्हें… सब फील हुआ? उसके गाल लाल हो जाते हैं, लेकिन नज़र नहीं हटाती। हाँ। और अभी पुशअप्स के टाइम भी।",
+      "text": "Uski taraf dekhte ho. Tumhe… sab feel hua? Gaal laal ho jaate hain, lekin nazar nahi hatati. Haan. Aur abhi push-ups ke time bhi."
+    },
+    {
+      "beat": "4d ulta bhi",
+      "tts": "जो तुम फील करते हो, वह मैं फील करती हूँ। और उल्टा भी।",
+      "text": "Jo tum feel karte ho, main feel karti hoon. Aur ulta bhi."
+    },
+    {
+      "beat": "4e mirror neurons real science",
+      "tts": "पर क्या रियल साइंस में भी ऐसा कोई कनेक्शन होता है? दिमाग में मिरर न्यूरॉन्स होते हैं, जो सामने वाले के दर्द या इमोशन को देखकर दस से बीस परसेंट तक खुद फायर करते हैं।",
+      "text": "Par kya real science mein bhi aisa connection hota hai? Brain mein mirror neurons hote hain, jo saamne wale ke dard ya emotion ko dekh kar das se bees percent tak khud fire karte hain."
+    },
+    {
+      "beat": "4f heart sync lock",
+      "tts": "और रिसर्च दिखाती है कि गहरे आई कॉन्टैक्ट में दो लोगों की हार्ट रेट और साँस तक एक ही रिदम में सिंक हो सकती है। पर यहाँ यह लिंक पूरे सौ परसेंट टू-वे पर लॉक था।",
+      "text": "Aur research dikhati hai ki gehre eye-contact mein do logon ki heart rate aur saans tak sync ho sakti hai. Par yahan yeh link pure sau percent two-way par lock tha."
+    },
+    {
+      "beat": "4g step closer test dare",
+      "tts": "वह एक कदम और पास आती है और बिल्कुल धीमी आवाज़ में बोलती है। हमें टेस्ट करना पड़ेगा कि यह कितना दूर तक जाता है।",
+      "text": "Woh ek kadam aur paas aati hai aur bilkul dheemi aawaz mein bolti hai. Humein test karna padega ki yeh kitna door tak jaata hai."
+    },
+    {
+      "beat": "5a empty court dusk",
+      "tts": "कॉलेज लगभग खाली हो चुका है। शाम की हल्की धुंध में वह पुराने बास्केटबॉल कोर्ट के पास लो वॉल पर बैठ जाती है। तुम उसके सामने खड़े हो।",
+      "text": "College almost empty ho chuka hai. Shaam ke dusk mein woh abandoned court ke paas low wall pe baith jaati hai. Tum uske saamne khade ho."
+    },
+    {
+      "beat": "5b finger trace wrist",
+      "tts": "वह बिना कुछ कहे धीरे से अपनी ही कलाई और आर्म पर एक उंगली घुमाती है। ठीक उसी पल तुम्हें वही सॉफ्ट इलेक्ट्रिक सिहरन अपनी स्किन पर फील होती है।",
+      "text": "Woh dheere se apni hi wrist aur arm pe ek ungli ghumati hai. Tumhe bilkul wahi soft electric sensation apni skin pe feel hota hai."
+    },
+    {
+      "beat": "5c you mirror back",
+      "tts": "तुम भी उसी तरह अपनी आर्म पर उंगली घुमाते हो। हवा शांत है, फिर भी वह हल्की सी काँप जाती है।",
+      "text": "Tum bhi wahi karte ho. Hawa shaant hai, phir bhi woh thodi si kaanp jaati hai."
+    },
+    {
+      "beat": "5d dangerous smile higher",
+      "tts": "फिर वह एक खतरनाक सी स्माइल के साथ ऊपर देखती है। हायर।",
+      "text": "Phir woh dangerous si smile ke saath dekhti hai. Higher."
+    },
+    {
+      "beat": "5e ice bottle collarbone pulse",
+      "tts": "तुम थोड़ा हेज़िटेट करते हो। वह नहीं करती। वह पास रखी चिल्ड आइस बॉटल उठाती है और अपनी नेक की पल्स लाइन पर धीरे से दबा देती है।",
+      "text": "Tum thoda hesitate karte ho. Woh nahi karti. Woh paas rakhi chilled ice bottle uthati hai aur apni neck ki pulse line par dheere se daba deti hai."
+    },
+    {
+      "beat": "5f shock warmth rush",
+      "tts": "वह बर्फीला झटका और तेज गरमाहट एक साथ तुम्हारे पूरे शरीर में दौड़ जाती है। तुम्हारी साँस भारी पड़ने लगती है, दिल एक सौ अड़तालीस की स्पीड पर धड़क रहा है।",
+      "text": "Woh thanda shock aur garam warmth turant tumhare body mein daud jaati hai. Saans bhaari padne lagti hai, dil ek sau adtalis ki speed par dhadak raha hai."
+    },
+    {
+      "beat": "5g still think joke",
+      "tts": "वह एक सेकंड भी पलक झपकाए बिना पूरा टाइम तुम्हारा फेस देख रही होती है। अब भी लगता है यह कोई जोक है?",
+      "text": "Woh poora time tumhara face dekh rahi hoti hai. Ab bhi lagta hai yeh koi joke hai?"
+    },
+    {
+      "beat": "6a night bed try sleep",
+      "tts": "रात के ग्यारह बजकर अड़तालीस मिनट। बेड पर लेटे हो, दिन भर की बातों से ध्यान हटाने की पूरी कोशिश में। तभी अंधेरे कमरे में फोन की स्क्रीन चमकती है।",
+      "text": "Raat ko gyarah adtalis par bed pe lette ho, uske baare mein sochna avoid karne ki koshish mein. Tabhi dark room mein phone light up hota hai."
+    },
+    {
+      "beat": "6b chat open",
+      "tts": "क्रश का मैसेज आता है। अवेक हो? तुम टाइप करते हो, हाँ।",
+      "text": "Crush ka message aata hai: Awake ho? You: Haan."
+    },
+    {
+      "beat": "6c chat warning",
+      "tts": "क्रश। कुछ स्टुपिड मत करना। तुम। जैसे क्या? क्रश। तुम्हें पता है इग्जैक्टली जैसे क्या।",
+      "text": "Crush: Kuch stupid mat karna. You: Jaise kya? Crush: Tumhe pata hai exactly jaise kya."
+    },
+    {
+      "beat": "6d pause one minute",
+      "tts": "पूरा एक मिनट सन्नाटे में गुजर जाता है। स्क्रीन बुझती है और फिर एक और मैसेज पॉप होता है।",
+      "text": "Ek minute guzar jaata hai. Phir ek aur message aata hai."
+    },
+    {
+      "beat": "6e test warning freeze",
+      "tts": "क्रश। मैं कुछ टेस्ट करने वाली हूँ। गुस्सा मत करना। यह पढ़ते ही तुम बेड पर फ्रीज़ हो जाते हो।",
+      "text": "Crush: Main kuch test karne wali hoon. Gussa mat karna. Tum freeze ho jaate ho."
+    },
+    {
+      "beat": "6f pulse spike sheets tight",
+      "tts": "अचानक सीने और कलाई में एक तेज़, गरम पल्स और रोंगटे खड़े करने वाला ठंडा करंट दौड़ने लगता है। धीरे, जान-बूझकर, क्लियरली तुम्हारी तरफ से नहीं आ रहा।",
+      "text": "Achanak chest aur wrist mein ek intense, warm pulse aur thanda current daudna shuru hota hai. Dheere, deliberate, clearly tumhari taraf se nahi aa raha."
+    },
+    {
+      "beat": "6g eyes wide open",
+      "tts": "तुम्हारी आँखें तुरंत खुल जाती हैं। दिल डेढ़ सौ पार कर चुका है। हाथ बेडशीट्स पर कसकर टाइट हो जाता है।",
+      "text": "Aankhein khul jaati hain. Dil ek sau pachaas paar kar chuka hai. Haath sheets pe tight ho jaata hai."
+    },
+    {
+      "beat": "6h crush night room wicked smile",
+      "tts": "सिटी के दूसरे साइड, वह अपने बेड पर डिम लैम्प की रोशनी में साइड पर लेटी हुई है। आँखें आधी बंद, हेडफोन्स कान में, एक हाथ में आइस क्यूब कलाई पर दबाए और चेहरे पर एक छोटी सी शरारती स्माइल।",
+      "text": "City ke doosre side woh apni side pe leti hui hai, aankhein half-closed, headphones lagaye, ek haath wrist par cold ice cube dabaye aur chehre pe ek chhoti si wicked smile."
+    },
+    {
+      "beat": "7a ruk ja chat",
+      "tts": "थोड़े से काँपते हाथों से फोन उठाते हो। तुम टाइप करते हो, रुक जा। क्रश का जवाब तुरंत आता है। क्यों? सुबह तो तुमने शुरू किया था।",
+      "text": "Thode se kaante haathon se phone uthate ho. You: Ruk ja. Crush: Kyun? Subah toh tumne shuru kiya tha."
+    },
+    {
+      "beat": "7b private nahi raha",
+      "tts": "तुम लिखते हो, वह प्राइवेट था। और उसका आखिरी रिप्लाई स्क्रीन हिला देता है। अब कुछ प्राइवेट नहीं रहा, लियो।",
+      "text": "You: Woh private tha. Crush: Ab kuch private nahi raha, Leo."
+    },
+    {
+      "beat": "7c teasing slow pulse pillow",
+      "tts": "वह पल्स और ठंडी सिहरन लगातार जारी रहती है। अब और स्लो, ऑलमोस्ट टीज़िंग। साँस अनइवन हो जाती है। तुम अपना फेस पिलो में दबा देते हो।",
+      "text": "Sensation continue rehti hai, ab aur slow, almost teasing. Saans uneven ho jaati hai. Face pillow mein daba dete ho."
+    },
+    {
+      "beat": "7d stops last message",
+      "tts": "फिर अचानक सब शांत हो जाता है। आखिरी मैसेज की घंटी बजती है।",
+      "text": "Phir woh ruk jaati hai. Last message aata hai."
+    },
+    {
+      "beat": "7e tomorrow class threat",
+      "tts": "सो जाओ अच्छे से, लियो। कल पूरी क्लास के सामने पता चलेगा कि तुम भी मेरी हर चीज़ फील कर सकते हो या नहीं।",
+      "text": "Crush: So jao acche se, Leo. Kal poori class ke saamne pata chalega ki tum bhi meri har cheez feel kar sakte ho ya nahi."
+    },
+    {
+      "beat": "7f ceiling stare sleep gone",
+      "tts": "तुम छत को देखते रहते हो। दिल ज़ोर-ज़ोर से धड़क रहा है। पहले से पता है कि आज रात नींद आने वाली नहीं।",
+      "text": "Ceiling ko dekhte rehte ho, dil zor se dhadak raha hai, pehle se pata hai neend aane wali nahi."
+    },
+    {
+      "beat": "7g lamp off smiling",
+      "tts": "और सिटी के दूसरे साइड, वह कमरे की लाइट ऑफ करती है… अभी भी मुस्कुराते हुए।",
+      "text": "Aur city ke doosre side, woh light off karti hai… abhi bhi muskurate hue."
+    },
+    {
+      "beat": "7h outro part 2 hook",
+      "tts": "पार्ट वन यहीं खत्म होता है। अगर कल क्लास में क्रश यह पावर सबके सामने यूज़ करे, तो लियो को क्या करना चाहिए? पार्ट टू के लिए कमेंट में बताओ।",
+      "text": "End of Part 1. Agar kal class mein yeh power use ho, toh Leo ko kya karna chahiye? Part 2 ke liye comment mein batao."
+    }
+  ],
+  "science": [
+    {
+      "claim": "Mirror neurons in the human premotor and somatosensory cortices fire both when experiencing sensation and when observing someone else (~10-20% empathic resonance).",
+      "working": "Discovered in the 1990s by Giacomo Rizzolatti's group at the University of Parma; functional neuroimaging confirms overlapping neural activation in the anterior insula and somatosensory cortex during observed touch and pain.",
+      "source": "OpenStax Psychology 2e / Rizzolatti & Craighero, Annual Review of Neuroscience (2004)"
+    },
+    {
+      "claim": "Heart rate (~72 bpm resting up to 140+ bpm under high arousal) and breathing rhythm synchronize measurably between emotionally focused pairs.",
+      "working": "Physiological synchrony studies show interpersonal autonomic coupling in heart rate variability and respiratory sinus arrhythmia during sustained eye contact.",
+      "source": "OpenStax Anatomy & Physiology Ch. 19; Helm et al., Emotion (2012)"
+    }
+  ],
+  "gaps": {
+    "word": 0.13,
+    "comma": 0.25,
+    "sentence": 0.42,
+    "question": 0.62,
+    "pairs": {
+      "hai|Imagine": 0.45,
+      "hai|Tumhari": 0.55,
+      "hai|Bed": 0.45,
+      "sukoon|Par": 0.72,
+      "jaati|Woh": 0.45,
+      "hell|Tumhe": 0.65,
+      "ho|Kya": 0.75,
+      "ho|Nau": 0.85,
+      "hai|Tum": 0.38,
+      "hua|Tabhi": 0.55,
+      "tha|Uske": 0.48,
+      "hai|Lecture": 0.85,
+      "Three|Aath": 0.52,
+      "hai|Room": 0.48,
+      "hai|Chaudah": 0.62,
+      "hai|Woh": 0.52,
+      "hai|Last": 0.88,
+      "bhi|Par": 0.68,
+      "tha|Woh": 0.55,
+      "hai|College": 0.88,
+      "ho|Woh": 0.55,
+      "Higher|Tum": 0.75,
+      "hai|Raat": 0.92,
+      "aata|Crush": 0.72,
+      "jaate|Achanak": 0.65,
+      "smile|Thode": 0.68,
+      "Leo|Sensation": 0.72,
+      "ho|Phir": 0.68,
+      "nahi|Aur": 0.65,
+      "hue|End": 0.95
+    }
+  },
+  "shots": [
+    {
+      "id": "S1",
+      "size": "wide",
+      "set": "bedroom",
+      "key": 20,
+      "note": "Dark 7:00 AM bedroom, blue window moon fading, Leo under duvet."
+    },
+    {
+      "id": "S2",
+      "size": "extreme close-up",
+      "set": "bedroom",
+      "key": 18,
+      "note": "Leo eyes opening slowly in dark room; faint crimson blush & heartbeat rising."
+    },
+    {
+      "id": "S3",
+      "size": "medium",
+      "set": "bedroom",
+      "key": 24,
+      "note": "Leo sitting up on bed edge smiling mischievously, BPM 140 tag."
+    },
+    {
+      "id": "S4",
+      "size": "close-up",
+      "set": "bedroom",
+      "key": 16,
+      "note": "Bedroom door latch clicking locked tight."
+    },
+    {
+      "id": "S5",
+      "size": "medium",
+      "set": "bathroom",
+      "key": 24,
+      "note": "Steamy dark bathroom frosted glass silhouette under icy cold shower mist."
+    },
+    {
+      "id": "S6",
+      "size": "split-screen",
+      "set": "split",
+      "key": 22,
+      "note": "Split screen: left blue shower steam, right Crush snapping rigid in her dark bed."
+    },
+    {
+      "id": "S7",
+      "size": "close-up",
+      "set": "bedroom",
+      "key": 22,
+      "note": "Crush in her dark bed catching breath with cyan chill + rose blush."
+    },
+    {
+      "id": "S8",
+      "size": "medium",
+      "set": "bedroom",
+      "key": 20,
+      "note": "Crush bolt upright gripping bedsheet whispering What the hell?"
+    },
+    {
+      "id": "S9",
+      "size": "close-up",
+      "set": "bathroom",
+      "key": 18,
+      "note": "Leo smiling smugly grabbing morning towel completely unaware."
+    },
+    {
+      "id": "S10",
+      "size": "title, wide",
+      "set": "apartments",
+      "key": 36,
+      "note": "Split dawn city skyline with neural pulse bridge & TitleCard."
+    },
+    {
+      "id": "S11",
+      "size": "wide",
+      "set": "corridor",
+      "key": 22,
+      "note": "Sunlit morning college corridor: Leo walking slowly looking distracted."
+    },
+    {
+      "id": "S12",
+      "size": "two-shot",
+      "set": "corridor",
+      "key": 20,
+      "note": "By stairs: Aarav with coffee teasing Leo (tune soya nahi kya?)."
+    },
+    {
+      "id": "S13",
+      "size": "close-up",
+      "set": "corridor",
+      "key": 16,
+      "note": "Leo brushing Aarav off (Shut up yaar)."
+    },
+    {
+      "id": "S14",
+      "size": "hero reveal",
+      "set": "corridor",
+      "key": 24,
+      "note": "Crush entering corridor doorway in crisp white kurti & flowing long open hair."
+    },
+    {
+      "id": "S15",
+      "size": "close-up",
+      "set": "corridor",
+      "key": 18,
+      "note": "Leo staring one beat too long while Aarav flashes naughty smirk beside him."
+    },
+    {
+      "id": "S16",
+      "size": "close-up",
+      "set": "corridor",
+      "key": 22,
+      "note": "Eye lock freeze frame: Crush eyes meet Leo, sudden morning memory blush flicker."
+    },
+    {
+      "id": "S17",
+      "size": "medium",
+      "set": "corridor",
+      "key": 18,
+      "note": "Crush quickly turns away hiding flushed cheeks and enters classroom."
+    },
+    {
+      "id": "S18",
+      "size": "wide",
+      "set": "classroom",
+      "key": 20,
+      "note": "Classroom: strict punishment board reading 15 PUSH-UPS as kids look round."
+    },
+    {
+      "id": "S19",
+      "size": "medium",
+      "set": "classroom",
+      "key": 18,
+      "note": "Leo drops cleanly to floor starting push-ups: One, Two, Three."
+    },
+    {
+      "id": "S20",
+      "size": "close-up",
+      "set": "classroom",
+      "key": 22,
+      "note": "Push-ups 4 to 8: Leo arms straining crimson heat, sweat beads dropping."
+    },
+    {
+      "id": "S21",
+      "size": "medium",
+      "set": "classroom",
+      "key": 18,
+      "note": "Across room: Crush seated at desk gripping wood edge white-knuckled."
+    },
+    {
+      "id": "S22",
+      "size": "close-up",
+      "set": "classroom",
+      "key": 22,
+      "note": "Crush shoulders tightening, blushing red, biting inner cheek silently."
+    },
+    {
+      "id": "S23",
+      "size": "split-screen",
+      "set": "split",
+      "key": 22,
+      "note": "Count 14-15 climax: Leo finishes pushing up -> both exhale relief simultaneously!"
+    },
+    {
+      "id": "S24",
+      "size": "extreme close-up",
+      "set": "classroom",
+      "key": 22,
+      "note": "Crush turns head directly locking fierce knowing eyes straight onto Leo."
+    },
+    {
+      "id": "S25",
+      "size": "wide",
+      "set": "corridor",
+      "key": 18,
+      "note": "Last bell rings: Crush grabs Leo wrist pulling him behind sports building."
+    },
+    {
+      "id": "S26",
+      "size": "two-shot",
+      "set": "sports",
+      "key": 22,
+      "note": "Behind old sports building: Crush confronts Leo intense face-to-face."
+    },
+    {
+      "id": "S27",
+      "size": "close-up",
+      "set": "sports",
+      "key": 18,
+      "note": "Leo caught silent, then whispering: Tumhe… sab feel hua?"
+    },
+    {
+      "id": "S28",
+      "size": "close-up",
+      "set": "sports",
+      "key": 20,
+      "note": "Crush blushing but steady: Haan. Jo tum feel karte ho, main feel karti hoon. Aur ulta bhi."
+    },
+    {
+      "id": "S29",
+      "size": "schematic",
+      "set": "schematic",
+      "key": 28,
+      "note": "Blueprint brain diagram lighting Mirror Neurons firing (10-20% empathy resonance)."
+    },
+    {
+      "id": "S30",
+      "size": "schematic",
+      "set": "schematic",
+      "key": 28,
+      "note": "Dual heartbeats syncing 72 to 125 BPM with 100% two-way wireless arrows."
+    },
+    {
+      "id": "S31",
+      "size": "close-up",
+      "set": "sports",
+      "key": 20,
+      "note": "Crush steps one pace closer in dusk shadow: Humein test karna padega kitna door jaata hai."
+    },
+    {
+      "id": "S32",
+      "size": "wide",
+      "set": "sports",
+      "key": 22,
+      "note": "Abandoned court sunset: Crush perched calmly on low wall, Leo standing in front."
+    },
+    {
+      "id": "S33",
+      "size": "macro",
+      "set": "sports",
+      "key": 20,
+      "note": "Close-up Crush trailing one fingertip slowly across her own wrist & forearm with cyan sparkles."
+    },
+    {
+      "id": "S34",
+      "size": "close-up",
+      "set": "sports",
+      "key": 20,
+      "note": "Leo shivers softly feeling identical electric tickle along his own arm."
+    },
+    {
+      "id": "S35",
+      "size": "two-shot",
+      "set": "sports",
+      "key": 20,
+      "note": "Leo traces his arm back; Crush trembles slightly, then smirks dangerously: Higher."
+    },
+    {
+      "id": "S36",
+      "size": "close-up",
+      "set": "sports",
+      "key": 20,
+      "note": "Leo hesitates slightly; Crush presses chilled steel bottle against her neck pulse point!"
+    },
+    {
+      "id": "S37",
+      "size": "split-screen",
+      "set": "split",
+      "key": 22,
+      "note": "Split crimson-cyan chill: Leo breathless, BPM meter shooting up to 148 BPM."
+    },
+    {
+      "id": "S38",
+      "size": "extreme close-up",
+      "set": "sports",
+      "key": 22,
+      "note": "Crush unblinking gaze locked on Leo: Ab bhi lagta hai yeh koi joke hai?"
+    },
+    {
+      "id": "S39",
+      "size": "wide",
+      "set": "bedroom",
+      "key": 22,
+      "note": "Night bedroom 11:48 PM: Leo lying awake avoiding thoughts until phone buzzes bright."
+    },
+    {
+      "id": "S40",
+      "size": "ui",
+      "set": "chat",
+      "key": 24,
+      "note": "Dark WhatsApp UI bubbles 1: Awake ho? -> Haan -> Kuch stupid mat karna -> Jaise kya..."
+    },
+    {
+      "id": "S41",
+      "size": "close-up",
+      "set": "bedroom",
+      "key": 20,
+      "note": "Dark silent pause at 11:49 PM as phone screen dims then buzzes again."
+    },
+    {
+      "id": "S42",
+      "size": "ui",
+      "set": "chat",
+      "key": 22,
+      "note": "Chat bubble pops warning: Main kuch test karne wali hoon. Gussa mat karna."
+    },
+    {
+      "id": "S43",
+      "size": "medium",
+      "set": "bedroom",
+      "key": 22,
+      "note": "Leo freezes rigid in dark bed as intense crimson-cyan pulse swells across sheets."
+    },
+    {
+      "id": "S44",
+      "size": "close-up",
+      "set": "bedroom",
+      "key": 22,
+      "note": "Leo eyes wide open, 152 BPM pulse racing, fingers gripping bedsheets tight."
+    },
+    {
+      "id": "S45",
+      "size": "medium",
+      "set": "bedroom",
+      "key": 24,
+      "note": "Crush in warm night lamp light wearing headphones, pressing cold ice cube on wrist with wicked smile."
+    },
+    {
+      "id": "S46",
+      "size": "ui",
+      "set": "chat",
+      "key": 26,
+      "note": "Trembling hands reply chat 2: Ruk ja -> Subah tumne shuru kiya tha -> Woh private tha -> Ab kuch private nahi raha, Leo."
+    },
+    {
+      "id": "S47",
+      "size": "split-screen",
+      "set": "split",
+      "key": 22,
+      "note": "Slow teasing pulse ripples across dark split room; Leo buries face into pillow."
+    },
+    {
+      "id": "S48",
+      "size": "close-up",
+      "set": "bedroom",
+      "key": 18,
+      "note": "Sudden calm stop as pulse settles; Leo lifts head nervously waiting."
+    },
+    {
+      "id": "S49",
+      "size": "ui",
+      "set": "chat",
+      "key": 24,
+      "note": "Final message screen: So jao acche se, Leo. Kal poori class ke saamne pata chalega..."
+    },
+    {
+      "id": "S50",
+      "size": "wide",
+      "set": "bedroom",
+      "key": 22,
+      "note": "Leo staring wide-eyed straight up at ceiling; 120 BPM heart echoing sleeplessly."
+    },
+    {
+      "id": "S51",
+      "size": "close-up",
+      "set": "bedroom",
+      "key": 22,
+      "note": "Crush reaches out clicking lamp OFF; moonlight catches her faint wicked smile in darkness."
+    },
+    {
+      "id": "S52",
+      "size": "title, black",
+      "set": "blackout",
+      "key": 24,
+      "note": "End of Part 1 + Part 2 comment teaser card."
+    }
+  ],
+  "edit": [
+    {
+      "shot": "S1",
+      "at": "f:0"
+    },
+    {
+      "shot": "S2",
+      "at": "f:175"
+    },
+    {
+      "shot": "S1",
+      "at": "f:284"
+    },
+    {
+      "shot": "S2",
+      "at": "f:487"
+    },
+    {
+      "shot": "S3",
+      "at": "f:573"
+    },
+    {
+      "shot": "S4",
+      "at": "f:807"
+    },
+    {
+      "shot": "S5",
+      "at": "f:1005"
+    },
+    {
+      "shot": "S3",
+      "at": "f:1208"
+    },
+    {
+      "shot": "S6",
+      "at": "f:1331",
+      "look": "chill"
+    },
+    {
+      "shot": "S7",
+      "at": "f:1526",
+      "look": "chill"
+    },
+    {
+      "shot": "S8",
+      "at": "f:1805"
+    },
+    {
+      "shot": "S9",
+      "at": "f:2069"
+    },
+    {
+      "shot": "S10",
+      "at": "f:2242"
+    },
+    {
+      "shot": "S11",
+      "at": "f:2379"
+    },
+    {
+      "shot": "S12",
+      "at": "f:2596"
+    },
+    {
+      "shot": "S13",
+      "at": "f:2702"
+    },
+    {
+      "shot": "S12",
+      "at": "f:2785"
+    },
+    {
+      "shot": "S13",
+      "at": "f:2974"
+    },
+    {
+      "shot": "S14",
+      "at": "f:3037"
+    },
+    {
+      "shot": "S15",
+      "at": "f:3259"
+    },
+    {
+      "shot": "S14",
+      "at": "f:3374"
+    },
+    {
+      "shot": "S15",
+      "at": "f:3482"
+    },
+    {
+      "shot": "S16",
+      "at": "f:3637",
+      "look": "sync"
+    },
+    {
+      "shot": "S13",
+      "at": "f:3891"
+    },
+    {
+      "shot": "S16",
+      "at": "f:3976",
+      "look": "sync"
+    },
+    {
+      "shot": "S17",
+      "at": "f:4067"
+    },
+    {
+      "shot": "S18",
+      "at": "f:4230"
+    },
+    {
+      "shot": "S19",
+      "at": "f:4516"
+    },
+    {
+      "shot": "S20",
+      "at": "f:4707",
+      "look": "sync"
+    },
+    {
+      "shot": "S21",
+      "at": "f:5002",
+      "look": "sync"
+    },
+    {
+      "shot": "S22",
+      "at": "f:5210",
+      "look": "sync"
+    },
+    {
+      "shot": "S20",
+      "at": "f:5467",
+      "look": "sync"
+    },
+    {
+      "shot": "S23",
+      "at": "f:5591",
+      "look": "sync"
+    },
+    {
+      "shot": "S24",
+      "at": "f:5896",
+      "look": "sync"
+    },
+    {
+      "shot": "S25",
+      "at": "f:6178"
+    },
+    {
+      "shot": "S26",
+      "at": "f:6435"
+    },
+    {
+      "shot": "S27",
+      "at": "f:6679"
+    },
+    {
+      "shot": "S26",
+      "at": "f:6774"
+    },
+    {
+      "shot": "S27",
+      "at": "f:6860"
+    },
+    {
+      "shot": "S28",
+      "at": "f:6985"
+    },
+    {
+      "shot": "S27",
+      "at": "f:7139"
+    },
+    {
+      "shot": "S28",
+      "at": "f:7261"
+    },
+    {
+      "shot": "S29",
+      "at": "f:7412"
+    },
+    {
+      "shot": "S30",
+      "at": "f:7752",
+      "look": "sync"
+    },
+    {
+      "shot": "S31",
+      "at": "f:8102"
+    },
+    {
+      "shot": "S32",
+      "at": "f:8365"
+    },
+    {
+      "shot": "S33",
+      "at": "f:8499",
+      "look": "chill"
+    },
+    {
+      "shot": "S34",
+      "at": "f:8862",
+      "look": "chill"
+    },
+    {
+      "shot": "S35",
+      "at": "f:9050",
+      "look": "sync"
+    },
+    {
+      "shot": "S36",
+      "at": "f:9439",
+      "look": "chill"
+    },
+    {
+      "shot": "S37",
+      "at": "f:9502",
+      "look": "chill"
+    },
+    {
+      "shot": "S36",
+      "at": "f:9544",
+      "look": "chill"
+    },
+    {
+      "shot": "S37",
+      "at": "f:9739",
+      "look": "sync"
+    },
+    {
+      "shot": "S34",
+      "at": "f:9921",
+      "look": "sync"
+    },
+    {
+      "shot": "S38",
+      "at": "f:10107",
+      "look": "sync"
+    },
+    {
+      "shot": "S39",
+      "at": "f:10362"
+    },
+    {
+      "shot": "S40",
+      "at": "f:10716"
+    },
+    {
+      "shot": "S41",
+      "at": "f:11119"
+    },
+    {
+      "shot": "S42",
+      "at": "f:11370"
+    },
+    {
+      "shot": "S43",
+      "at": "f:11613",
+      "look": "sync"
+    },
+    {
+      "shot": "S44",
+      "at": "f:11956",
+      "look": "sync"
+    },
+    {
+      "shot": "S45",
+      "at": "f:12241",
+      "look": "chill"
+    },
+    {
+      "shot": "S43",
+      "at": "f:12467",
+      "look": "sync"
+    },
+    {
+      "shot": "S41",
+      "at": "f:12675"
+    },
+    {
+      "shot": "S46",
+      "at": "f:12839"
+    },
+    {
+      "shot": "S47",
+      "at": "f:13325",
+      "look": "sync"
+    },
+    {
+      "shot": "S45",
+      "at": "f:13600",
+      "look": "chill"
+    },
+    {
+      "shot": "S48",
+      "at": "f:13707"
+    },
+    {
+      "shot": "S49",
+      "at": "f:13895"
+    },
+    {
+      "shot": "S50",
+      "at": "f:14133"
+    },
+    {
+      "shot": "S51",
+      "at": "f:14414"
+    },
+    {
+      "shot": "S52",
+      "at": "f:14613"
+    }
+  ],
+  "fx": [
+    {
+      "at": "S5",
+      "kind": "flash",
+      "color": "#7FD4FF",
+      "o": 0.45
+    },
+    {
+      "at": "S6",
+      "kind": "flash",
+      "color": "#FFE0EC",
+      "o": 0.4
+    },
+    {
+      "at": "S10",
+      "kind": "flash",
+      "color": "#FFF3DC",
+      "o": 0.5
+    },
+    {
+      "at": "S16",
+      "kind": "flash",
+      "color": "#FFE0EC",
+      "o": 0.35
+    },
+    {
+      "at": "S23",
+      "kind": "flash",
+      "color": "#FFF3DC",
+      "o": 0.5
+    },
+    {
+      "at": "S24",
+      "kind": "shake",
+      "len": 8,
+      "amp": 6
+    },
+    {
+      "at": "S37",
+      "kind": "flash",
+      "color": "#7FD4FF",
+      "o": 0.45
+    },
+    {
+      "at": "S37",
+      "kind": "shake",
+      "len": 10,
+      "amp": 7
+    },
+    {
+      "at": "S43",
+      "kind": "flash",
+      "color": "#FF4A6E",
+      "o": 0.4
+    },
+    {
+      "at": "S47",
+      "kind": "shake",
+      "len": 12,
+      "amp": 5
+    },
+    {
+      "at": "S51+14",
+      "kind": "flash",
+      "color": "#111626",
+      "o": 0.55
+    }
+  ],
+  "cast": [
+    "Leo (hoodie)",
+    "Crush (white kurti)",
+    "Aarav (denim)"
+  ],
+  "sound": {
+    "clips": {
+      "room_tone": [
+        "quiet indoor room tone in the evening, faint distant city hum, no voices",
+        12.5
+      ],
+      "roof_wind": [
+        "a gentle evening breeze on a city rooftop, distant traffic",
+        7.0
+      ],
+      "music": [
+        "sparse late night lo-fi music, soft felt piano over a slow brushed beat and warm tape hiss, curious and a little lonely, 72 bpm, no vocals",
+        14.0
+      ],
+      "heartbeat": [
+        "one single deep slow human heartbeat thump, close and low",
+        0.7
+      ],
+      "sleep_breath": [
+        "a child breathing slowly and softly in deep sleep, one quiet breath in and out, close, no voice",
+        1.4
+      ],
+      "gasp": [
+        "two young people gasping in surprise at the same moment, cartoon, short",
+        0.8
+      ],
+      "dread_drone": [
+        "a very low quiet unsettling sub bass drone swelling slowly, dread, no melody",
+        2.5
+      ],
+      "drone_hit": [
+        "a dark ominous low drone hit, deep cinematic horror sting",
+        2.6
+      ],
+      "class_murmur": [
+        "a quiet classroom murmur, kids whispering, chairs shuffling",
+        2.0
+      ],
+      "pop": [
+        "a cartoon speech bubble pop, short and bright",
+        0.5
+      ],
+      "point_chime": [
+        "a short bright soft arcade point-gain chime, two rising notes",
+        0.5
+      ],
+      "copy_click": [
+        "a crisp satisfying computer copy click with a tiny soft digital chime, short",
+        0.5
+      ],
+      "door_creak": [
+        "an old wooden bedroom door creaking slowly open in a silent house, one long low creak",
+        1.3
+      ],
+      "switch_off": [
+        "a heavy electrical breaker switching off with a dull clunk",
+        0.5
+      ],
+      "step": [
+        "a single sneaker footstep on a wooden stair, close",
+        0.5
+      ],
+      "scan_beep": [
+        "a short electronic scanner sweep, thin rising beeps, science lab",
+        0.7
+      ],
+      "sparkle": [
+        "a short bright magical sparkle twinkle, cartoon",
+        0.8
+      ],
+      "title_boom": [
+        "a cinematic whoosh rising into a deep boom impact",
+        1.6
+      ],
+      "deep_water": [
+        "deep underwater ambience, slow soft bubbles and a low muffled current, no voices",
+        4.0
+      ],
+      "counter_tick": [
+        "a fast mechanical counter ticking up rapidly, digits rolling over, getting faster",
+        1.6
+      ],
+      "gulp": [
+        "a nervous cartoon gulp, short",
+        0.5
+      ]
+    },
+    "events": [
+      [
+        "S1",
+        "room_tone",
+        0.08,
+        "onset",
+        "S5"
+      ],
+      [
+        "S3+4",
+        "heartbeat",
+        0.25
+      ],
+      [
+        "S4+6",
+        "copy_click",
+        0.28
+      ],
+      [
+        "S5",
+        "deep_water",
+        0.22,
+        "onset",
+        "S6"
+      ],
+      [
+        "S6+2",
+        "gasp",
+        0.24
+      ],
+      [
+        "S7+6",
+        "sleep_breath",
+        0.2
+      ],
+      [
+        "S10+2",
+        "title_boom",
+        0.16,
+        "peak"
+      ],
+      [
+        "S11",
+        "class_murmur",
+        0.09,
+        "onset",
+        "S14"
+      ],
+      [
+        "S14+6",
+        "sparkle",
+        0.22
+      ],
+      [
+        "S16+4",
+        "heartbeat",
+        0.26
+      ],
+      [
+        "S18",
+        "class_murmur",
+        0.1,
+        "onset",
+        "S21"
+      ],
+      [
+        "S20+6",
+        "sleep_breath",
+        0.22
+      ],
+      [
+        "S23",
+        "counter_tick",
+        0.14,
+        "onset",
+        "S24"
+      ],
+      [
+        "S24+4",
+        "drone_hit",
+        0.16
+      ],
+      [
+        "S26",
+        "roof_wind",
+        0.07,
+        "onset",
+        "S29"
+      ],
+      [
+        "S29",
+        "scan_beep",
+        0.22
+      ],
+      [
+        "S30",
+        "counter_tick",
+        0.14,
+        "onset",
+        "S31"
+      ],
+      [
+        "S32",
+        "roof_wind",
+        0.07,
+        "onset",
+        "S36"
+      ],
+      [
+        "S33+6",
+        "sparkle",
+        0.24
+      ],
+      [
+        "S36+8",
+        "gasp",
+        0.22
+      ],
+      [
+        "S37",
+        "dread_drone",
+        0.14,
+        "onset",
+        "S39"
+      ],
+      [
+        "S39",
+        "room_tone",
+        0.09,
+        "onset",
+        "S44"
+      ],
+      [
+        "S40+2",
+        "pop",
+        0.28
+      ],
+      [
+        "S42+2",
+        "point_chime",
+        0.3
+      ],
+      [
+        "S43",
+        "dread_drone",
+        0.15,
+        "onset",
+        "S46"
+      ],
+      [
+        "S46+2",
+        "pop",
+        0.26
+      ],
+      [
+        "S48+4",
+        "gulp",
+        0.2
+      ],
+      [
+        "S49+2",
+        "point_chime",
+        0.3
+      ],
+      [
+        "S51+10",
+        "switch_off",
+        0.28
+      ],
+      [
+        "S52+4",
+        "drone_hit",
+        0.15
+      ]
+    ],
+    "repeats": [
+      {
+        "at": "S3",
+        "clip": "heartbeat",
+        "n": 5,
+        "every": 14,
+        "gain": [
+          0.16,
+          0.26
+        ],
+        "pitch": [
+          0.95,
+          1.05
+        ],
+        "note": "morning elevated pulse"
+      },
+      {
+        "at": "S21",
+        "clip": "heartbeat",
+        "n": 8,
+        "every": 12,
+        "gain": [
+          0.18,
+          0.28
+        ],
+        "pitch": [
+          0.96,
+          1.08
+        ],
+        "note": "pushup sync pulse in class"
+      },
+      {
+        "at": "S44",
+        "clip": "heartbeat",
+        "n": 10,
+        "every": 11,
+        "gain": [
+          0.22,
+          0.32
+        ],
+        "pitch": [
+          1.0,
+          1.12
+        ],
+        "note": "midnight 152 bpm rush"
+      }
+    ],
+    "music": {
+      "clip": "music",
+      "until": "S48"
+    },
+    "levels": {
+      "sfx_lu": -9.0,
+      "music_lu": -14.5
+    }
+  }
+}
