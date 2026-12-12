@@ -17,17 +17,17 @@ jobs:
       matrix:
         include:
           - id: 0
-            frames: 0-2499
+            frames: 0-2399
           - id: 1
-            frames: 2500-4999
+            frames: 2400-4799
           - id: 2
-            frames: 5000-7499
+            frames: 4800-7199
           - id: 3
-            frames: 7500-9999
+            frames: 7200-9599
           - id: 4
-            frames: 10000-12499
+            frames: 9600-11999
           - id: 5
-            frames: 12500-14984
+            frames: 12000-14207
 
     steps:
       - name: Checkout repository
@@ -61,7 +61,7 @@ jobs:
         working-directory: crush-sync-studio
         run: |
           mkdir -p out/crush-sync/chunks
-          npx remotion render src/index.ts CrushSync out/crush-sync/chunks/chunk-${{ matrix.id }}.mp4 --frames=${{ matrix.frames }} --concurrency=4 --muted --crf=18 --log=error
+          npx remotion render src/index.ts CrushSync out/crush-sync/chunks/chunk-${{ matrix.id }}.mp4 --frames=${{ matrix.frames }} --image-format=jpeg --jpeg-quality=92 --concurrency=4 --muted --crf=18 --log=error
 
       - name: Upload chunk ${{ matrix.id }}
         uses: actions/upload-artifact@v4
